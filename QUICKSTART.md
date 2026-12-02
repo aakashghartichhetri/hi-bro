@@ -1,4 +1,4 @@
-# iFindMySchool V8.7 — Ready-to-run snapshot
+# iFindMySchool V8.7 — Monochrome UI
 
 The archive includes the actual validated aggregate database from the December 2, 2026 acquisition, enriched with the supplied June 2025 class-size workbook. No data download or API key is needed to start. Internet access may be needed to install Python dependencies or load external map tiles. This is a dated snapshot, not a continuously live connection to publishers.
 
@@ -7,7 +7,7 @@ The archive includes the actual validated aggregate database from the December 2
 Extract the archive. Open a terminal in `ifms-v8.7` (Python 3.13 must already be installed):
 
 ```sh
-cd ~/Downloads/ifms-v8.7
+cd ~/Downloads/hi-bro-monochrome-ui
 sh start.sh
 ```
 
@@ -45,3 +45,14 @@ Open http://localhost:8000. The Docker entrypoint seeds an empty persistent volu
 747 schools, 744 postal ZIPs, 743 mapped schools. 454,300 collision records and 48,949 pedestrian records were used to calculate aggregate traffic evidence. 2022–2025 complete calendar periods and partial 2026 (exclusive end December 2). 7,031 education rows including 14 suppressed/unavailable observations, three academic periods ending 2025, and 503 verified class-size values. The bundled SQLite contains aggregates, not the original individual collision/person records. The complete ten-indicator design is preserved, but only five types have actual data; the default recommendation uses a comparable fallback. Survey, cafeteria and matched-cohort growth values are not included. The source catalogue identifies a growth variable, not its values. Optional sources are documented; no missing values have been guessed.
 
 See `bundled-data/manifest.json`, `evidence/`, and `source-data/`. Original dated source reports are distinct from newly executed local checks. The class-size workbook and postal snapshot are included for reproducibility; do not manually edit the immutable seed. Back up `live-data/` before intentional updates. Maps and source links need internet access. Source records can change after the acquisition date.
+
+## Windows (PowerShell)
+
+```powershell
+py -3.13 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe scripts/seed_live.py
+.\.venv\Scripts\python.exe scripts/launch.py live --existing-only
+```
+
+Open http://localhost:8000. The UI uses a black background and white text. Charts and map evidence use grayscale marks to preserve meaning; print output remains paper-friendly.
