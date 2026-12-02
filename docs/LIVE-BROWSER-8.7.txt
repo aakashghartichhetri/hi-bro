@@ -1,0 +1,8 @@
+Live snapshot frontend: homepage at 390px passed
+Live snapshot frontend: matrix at 390px passed
+Live snapshot frontend: profile at 390px passed
+Live snapshot frontend: evidence at 390px passed
+Live snapshot frontend: homepage at 1440px passed
+Live snapshot frontend: matrix at 1440px passed
+Live snapshot frontend: profile at 1440px passed
+Live snapshot frontend: evidence at 1440px passed

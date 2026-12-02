@@ -1,0 +1,2936 @@
+[
+  {
+    "report_type": "D75",
+    "metric_variable_name": "attend_increase_mean_all",
+    "metric_display_name": "Average Change in Student Attendance",
+    "n": "60"
+  },
+  {
+    "report_type": "D75",
+    "metric_variable_name": "move_to_gen_pct_all",
+    "metric_display_name": "Integration into Non-D75 Environment",
+    "n": "61"
+  },
+  {
+    "report_type": "D75",
+    "metric_variable_name": "move_to_lre_pct_all",
+    "metric_display_name": "Movement of Students to Less Restrictive Environments",
+    "n": "59"
+  },
+  {
+    "report_type": "D75",
+    "metric_variable_name": "nysaa_ela_1_all",
+    "metric_display_name": "NYSAA - ELA Percent at Level 1",
+    "n": "59"
+  },
+  {
+    "report_type": "D75",
+    "metric_variable_name": "nysaa_ela_2_all",
+    "metric_display_name": "NYSAA - ELA Percent at Level 2",
+    "n": "59"
+  },
+  {
+    "report_type": "D75",
+    "metric_variable_name": "nysaa_ela_3_all",
+    "metric_display_name": "NYSAA - ELA Percent at Level 3",
+    "n": "59"
+  },
+  {
+    "report_type": "D75",
+    "metric_variable_name": "nysaa_ela_4_all",
+    "metric_display_name": "NYSAA - ELA Percent at Level 4",
+    "n": "59"
+  },
+  {
+    "report_type": "D75",
+    "metric_variable_name": "nysaa_mth_1_all",
+    "metric_display_name": "NYSAA - Math Percent at Level 1",
+    "n": "59"
+  },
+  {
+    "report_type": "D75",
+    "metric_variable_name": "nysaa_mth_2_all",
+    "metric_display_name": "NYSAA - Math Percent at Level 2",
+    "n": "59"
+  },
+  {
+    "report_type": "D75",
+    "metric_variable_name": "nysaa_mth_3_all",
+    "metric_display_name": "NYSAA - Math Percent at Level 3",
+    "n": "59"
+  },
+  {
+    "report_type": "D75",
+    "metric_variable_name": "nysaa_mth_4_all",
+    "metric_display_name": "NYSAA - Math Percent at Level 4",
+    "n": "59"
+  },
+  {
+    "report_type": "D75",
+    "metric_variable_name": "ord_sandi",
+    "metric_display_name": "Local Assessments",
+    "n": "51"
+  },
+  {
+    "report_type": "D75",
+    "metric_variable_name": "ord_standard_ela",
+    "metric_display_name": "Standard English Assessments",
+    "n": "44"
+  },
+  {
+    "report_type": "D75",
+    "metric_variable_name": "ord_standard_math",
+    "metric_display_name": "Standard Math Assessments",
+    "n": "44"
+  },
+  {
+    "report_type": "D75",
+    "metric_variable_name": "prof_nysaa_pct_ela_all",
+    "metric_display_name": "Average Student Proficiency, ELA - NYSAA",
+    "n": "59"
+  },
+  {
+    "report_type": "D75",
+    "metric_variable_name": "prof_nysaa_pct_mth_all",
+    "metric_display_name": "Average Student Proficiency, Math - NYSAA",
+    "n": "59"
+  },
+  {
+    "report_type": "EC",
+    "metric_variable_name": "attendance_k3_all",
+    "metric_display_name": "Average Student Attendance",
+    "n": "24"
+  },
+  {
+    "report_type": "EC",
+    "metric_variable_name": "chronic_absent_all",
+    "metric_display_name": "Percentage of Students with >90% Attendance",
+    "n": "24"
+  },
+  {
+    "report_type": "EC",
+    "metric_variable_name": "lre_all",
+    "metric_display_name": "Movement of Students with IEPs to Less Restrictive Environments",
+    "n": "31"
+  },
+  {
+    "report_type": "EC",
+    "metric_variable_name": "prof_pct_ela_all",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA",
+    "n": "7"
+  },
+  {
+    "report_type": "EC",
+    "metric_variable_name": "prof_pct_mth_all",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math",
+    "n": "7"
+  },
+  {
+    "report_type": "EC",
+    "metric_variable_name": "rating_mean_ela_all",
+    "metric_display_name": "Average Student Proficiency, ELA",
+    "n": "7"
+  },
+  {
+    "report_type": "EC",
+    "metric_variable_name": "rating_mean_mth_all",
+    "metric_display_name": "Average Student Proficiency, Math",
+    "n": "7"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "attendance_k8_all",
+    "metric_display_name": "Average Student Attendance",
+    "n": "1319"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "chronic_absent_ems_all",
+    "metric_display_name": "Percentage of Students with >90% Attendance",
+    "n": "1319"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "chronic_absent_ems_allea",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Asian",
+    "n": "1210"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "chronic_absent_ems_alleb",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Black",
+    "n": "1313"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "chronic_absent_ems_alleh",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Hispanic",
+    "n": "1319"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "chronic_absent_ems_allei",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Native American",
+    "n": "1138"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "chronic_absent_ems_allem",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Multiracial",
+    "n": "1200"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "chronic_absent_ems_allep",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Native Hawaiian or Pacific Islander",
+    "n": "781"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "chronic_absent_ems_allew",
+    "metric_display_name": "Percentage of Students with >90% Attendance - White",
+    "n": "1284"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "chronic_absent_ems_allgf",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Female",
+    "n": "1315"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "chronic_absent_ems_allgm",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Male",
+    "n": "1310"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "chronic_absent_ems_allgx",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Neither Female nor Male",
+    "n": "71"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "ele_core_all",
+    "metric_display_name": "MS Adjusted Core Course Pass Rate of Former Students",
+    "n": "672"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "hs_9gr_credits_all",
+    "metric_display_name": "9th Grade Adjusted Credit Accumulation of Former 8th Graders",
+    "n": "625"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "lre_all",
+    "metric_display_name": "Movement of Students with IEPs to Less Restrictive Environments",
+    "n": "1361"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "nyseslat_all",
+    "metric_display_name": "ELL Progress",
+    "n": "1345"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "pct_accelerated_all",
+    "metric_display_name": "Percent of 8th Graders Earning HS Credit",
+    "n": "633"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "pct_accel_lote_all",
+    "metric_display_name": "% of 8th Graders earning High School Credit in Language other than English",
+    "n": "633"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "pct_accel_mth_all",
+    "metric_display_name": "% of 8th Graders earning High School Credit in Math",
+    "n": "633"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "pct_accel_p_all",
+    "metric_display_name": "% of 8th Graders taking accelerated courses who passed",
+    "n": "530"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "pct_accel_p_lote_all",
+    "metric_display_name": "% of 8th Graders taking Language other than English accelerated courses who passed",
+    "n": "180"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "pct_accel_p_mth_all",
+    "metric_display_name": "% of 8th Graders taking Math accelerated courses who passed",
+    "n": "485"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "pct_accel_p_sci_all",
+    "metric_display_name": "% of 8th Graders taking Science accelerated courses who passed",
+    "n": "339"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "pct_accel_sci_all",
+    "metric_display_name": "% of 8th Graders earning High School Credit in Science",
+    "n": "633"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "pct_accel_try_all",
+    "metric_display_name": "% of 8th Graders taking any accelerated courses",
+    "n": "633"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "pct_accel_try_lote_all",
+    "metric_display_name": "% of 8th Graders taking accelerated Language other than English courses",
+    "n": "633"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "pct_accel_try_mth_all",
+    "metric_display_name": "% of 8th Graders taking accelerated Math courses",
+    "n": "633"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "pct_accel_try_sci_all",
+    "metric_display_name": "% of 8th Graders taking accelerated Science courses",
+    "n": "633"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "pct_core_ela_all",
+    "metric_display_name": "ELA Core Course Pass Rate",
+    "n": "648"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "pct_core_mth_all",
+    "metric_display_name": "Math Core Course Pass Rate",
+    "n": "648"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "pct_core_sci_all",
+    "metric_display_name": "Science Core Course Pass Rate",
+    "n": "648"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "pct_core_soc_all",
+    "metric_display_name": "Social Studies Core Course Pass Rate",
+    "n": "648"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_2plus_watn3_elalevel1",
+    "metric_display_name": "Percentage of Students at Level 2 or Higher in 5th Grade (Out of Students at Level 1 in 3rd Grade), ELA",
+    "n": "675"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_2plus_watn3_mthlevel1",
+    "metric_display_name": "Percentage of Students at Level 2 or Higher in 5th Grade (Out of Students at Level 1 in 3rd Grade), Math",
+    "n": "671"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_2plus_watn5_elalevel1",
+    "metric_display_name": "Percentage of Students at Level 2 or Higher in 8th Grade (Out of Students at Level 1 in 5th Grade), ELA",
+    "n": "604"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_2plus_watn5_mthlevel1",
+    "metric_display_name": "Percentage of Students at Level 2 or Higher in 8th Grade (Out of Students at Level 1 in 5th Grade), Math",
+    "n": "622"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_3gr",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA, Grade 3",
+    "n": "976"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_4gr",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA, Grade 4",
+    "n": "977"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_5gr",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA, Grade 5",
+    "n": "950"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_6gr",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA, Grade 6",
+    "n": "642"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_7gr",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA, Grade 7",
+    "n": "638"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_8gr",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA, Grade 8",
+    "n": "620"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_all",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA",
+    "n": "1360"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_allea",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA - Asian",
+    "n": "1159"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_alleb",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA - Black",
+    "n": "1336"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_alleh",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA - Hispanic or Latinx",
+    "n": "1360"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_allei",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA - Native American",
+    "n": "980"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_allem",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA - Multiracial",
+    "n": "1105"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_allep",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA - Native Hawaiian or Pacific Islander",
+    "n": "588"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_allew",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA - White",
+    "n": "1253"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_allgf",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA - Female",
+    "n": "1356"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_allgm",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA - Male",
+    "n": "1349"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_allgx",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA - Neither Female nor Male",
+    "n": "48"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_cap",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA - Students with IEPs",
+    "n": "1358"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_ela_ell",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, ELA - English Language Learners",
+    "n": "1356"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_3gr",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math, Grade 3",
+    "n": "976"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_4gr",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math, Grade 4",
+    "n": "977"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_5gr",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math, Grade 5",
+    "n": "950"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_6gr",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math, Grade 6",
+    "n": "642"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_7gr",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math, Grade 7",
+    "n": "639"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_8gr",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math, Grade 8",
+    "n": "629"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_all",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math",
+    "n": "1360"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_allea",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math - Asian",
+    "n": "1164"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_alleb",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math - Black",
+    "n": "1336"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_alleh",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math - Hispanic or Latinx",
+    "n": "1360"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_allei",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math - Native American",
+    "n": "979"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_allem",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math - Multiracial",
+    "n": "1102"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_allep",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math - Native Hawaiian or Pacific Islander",
+    "n": "592"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_allew",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math - White",
+    "n": "1256"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_allgf",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math - Female",
+    "n": "1356"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_allgm",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math - Male",
+    "n": "1349"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_allgx",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math - Neither Female nor Male",
+    "n": "50"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_cap",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math - Students with IEPs",
+    "n": "1358"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_mth_ell",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Math - English Language Learners",
+    "n": "1357"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_sci_8gr",
+    "metric_display_name": "Percentage of Students at Level 3 or 4, Science, Grade 8",
+    "n": "489"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_watn3_elalevel2",
+    "metric_display_name": "Percentage of Students at Level 3 or 4 in 5th Grade (Out of Students at Level 2 in 3rd Grade), ELA",
+    "n": "685"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_watn3_elalevel34",
+    "metric_display_name": "Percentage of Students at Level 3 or 4 in 5th Grade (Out of Students at Level 3 or 4 in 3rd Grade), ELA",
+    "n": "686"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_watn3_mthlevel2",
+    "metric_display_name": "Percentage of Students at Level 3 or 4 in 5th Grade (Out of Students at Level 2 in 3rd Grade), Math",
+    "n": "685"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_watn3_mthlevel34",
+    "metric_display_name": "Percentage of Students at Level 3 or 4 in 5th Grade (Out of Students at Level 3 or 4 in 3rd Grade), Math",
+    "n": "686"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_watn5_elalevel2",
+    "metric_display_name": "Percentage of Students at Level 3 or 4 in 8th Grade (Out of Students at Level 2 in 5th Grade), ELA",
+    "n": "615"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_watn5_elalevel34",
+    "metric_display_name": "Percentage of Students at Level 3 or 4 in 8th Grade (Out of Students at Level 3 or 4 in 5th Grade), ELA",
+    "n": "616"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_watn5_mthlevel2",
+    "metric_display_name": "Percentage of Students at Level 3 or 4 in 8th Grade (Out of Students at Level 2 in 5th Grade), Math",
+    "n": "624"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "prof_pct_watn5_mthlevel34",
+    "metric_display_name": "Percentage of Students at Level 3 or 4 in 8th Grade (Out of Students at Level 3 or 4 in 5th Grade), Math",
+    "n": "622"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_3gr",
+    "metric_display_name": "Average Student Proficiency, ELA, Grade 3",
+    "n": "976"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_4gr",
+    "metric_display_name": "Average Student Proficiency, ELA, Grade 4",
+    "n": "977"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_5gr",
+    "metric_display_name": "Average Student Proficiency, ELA, Grade 5",
+    "n": "950"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_6gr",
+    "metric_display_name": "Average Student Proficiency, ELA, Grade 6",
+    "n": "642"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_7gr",
+    "metric_display_name": "Average Student Proficiency, ELA, Grade 7",
+    "n": "638"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_8gr",
+    "metric_display_name": "Average Student Proficiency, ELA, Grade 8",
+    "n": "620"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_all",
+    "metric_display_name": "Average Student Proficiency, ELA",
+    "n": "1360"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_allea",
+    "metric_display_name": "Average Student Proficiency, ELA - Asian",
+    "n": "1159"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_alleb",
+    "metric_display_name": "Average Student Proficiency, ELA - Black",
+    "n": "1336"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_alleh",
+    "metric_display_name": "Average Student Proficiency, ELA - Hispanic or Latinx",
+    "n": "1360"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_allei",
+    "metric_display_name": "Average Student Proficiency, ELA - Native American",
+    "n": "980"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_allem",
+    "metric_display_name": "Average Student Proficiency, ELA - Multiracial",
+    "n": "1105"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_allep",
+    "metric_display_name": "Average Student Proficiency, ELA - Native Hawaiian or Pacific Islander",
+    "n": "588"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_allew",
+    "metric_display_name": "Average Student Proficiency, ELA - White",
+    "n": "1253"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_allgf",
+    "metric_display_name": "Average Student Proficiency, ELA - Female",
+    "n": "1356"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_allgm",
+    "metric_display_name": "Average Student Proficiency, ELA - Male",
+    "n": "1349"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_allgx",
+    "metric_display_name": "Average Student Proficiency, ELA - Neither Female nor Male",
+    "n": "48"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_ctt",
+    "metric_display_name": "Average Student Proficiency, ELA - Integrated Co-Teaching",
+    "n": "1355"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_ctt_setss",
+    "metric_display_name": "Average Student Proficiency, ELA - Integrated Co-Teaching and SETSS",
+    "n": "1358"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_ell",
+    "metric_display_name": "Average Student Proficiency, ELA - English Language Learners",
+    "n": "1356"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_low_c35",
+    "metric_display_name": "Average Student Proficiency, ELA - Lowest Third Citywide",
+    "n": "1356"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_low_s35",
+    "metric_display_name": "Average Student Proficiency, ELA - School's Lowest Third",
+    "n": "1359"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_sc",
+    "metric_display_name": "Average Student Proficiency, ELA - Special Class",
+    "n": "1227"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_setss",
+    "metric_display_name": "Average Student Proficiency, ELA - SETSS",
+    "n": "960"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_ela_ymocl35",
+    "metric_display_name": "Average Student Proficiency, ELA - Black or Hispanic Males in Lowest Third Citywide",
+    "n": "1319"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_3gr",
+    "metric_display_name": "Average Student Proficiency, Math, Grade 3",
+    "n": "976"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_4gr",
+    "metric_display_name": "Average Student Proficiency, Math, Grade 4",
+    "n": "977"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_5gr",
+    "metric_display_name": "Average Student Proficiency, Math, Grade 5",
+    "n": "950"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_6gr",
+    "metric_display_name": "Average Student Proficiency, Math, Grade 6",
+    "n": "642"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_7gr",
+    "metric_display_name": "Average Student Proficiency, Math, Grade 7",
+    "n": "639"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_8gr",
+    "metric_display_name": "Average Student Proficiency, Math, Grade 8",
+    "n": "629"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_all",
+    "metric_display_name": "Average Student Proficiency, Math",
+    "n": "1360"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_allea",
+    "metric_display_name": "Average Student Proficiency, Math - Asian",
+    "n": "1164"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_alleb",
+    "metric_display_name": "Average Student Proficiency, Math - Black",
+    "n": "1336"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_alleh",
+    "metric_display_name": "Average Student Proficiency, Math - Hispanic or Latinx",
+    "n": "1360"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_allei",
+    "metric_display_name": "Average Student Proficiency, Math - Native American",
+    "n": "979"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_allem",
+    "metric_display_name": "Average Student Proficiency, Math - Multiracial",
+    "n": "1102"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_allep",
+    "metric_display_name": "Average Student Proficiency, Math - Native Hawaiian or Pacific Islander",
+    "n": "592"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_allew",
+    "metric_display_name": "Average Student Proficiency, Math - White",
+    "n": "1256"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_allgf",
+    "metric_display_name": "Average Student Proficiency, Math - Female",
+    "n": "1356"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_allgm",
+    "metric_display_name": "Average Student Proficiency, Math - Male",
+    "n": "1349"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_allgx",
+    "metric_display_name": "Average Student Proficiency, Math - Neither Female nor Male",
+    "n": "50"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_ctt",
+    "metric_display_name": "Average Student Proficiency, Math - Integrated Co-Teaching",
+    "n": "1355"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_ctt_setss",
+    "metric_display_name": "Average Student Proficiency, Math - Integrated Co-Teaching and SETSS",
+    "n": "1358"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_ell",
+    "metric_display_name": "Average Student Proficiency, Math - English Language Learners",
+    "n": "1357"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_low_c35",
+    "metric_display_name": "Average Student Proficiency, Math - Lowest Third Citywide",
+    "n": "1355"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_low_s35",
+    "metric_display_name": "Average Student Proficiency, Math - School's Lowest Third",
+    "n": "1359"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_sc",
+    "metric_display_name": "Average Student Proficiency, Math - Special Class",
+    "n": "1229"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_setss",
+    "metric_display_name": "Average Student Proficiency, Math - SETSS",
+    "n": "956"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_mth_ymocl35",
+    "metric_display_name": "Average Student Proficiency, Math - Black or Hispanic Males in Lowest Third Citywide",
+    "n": "1311"
+  },
+  {
+    "report_type": "EMS",
+    "metric_variable_name": "rating_mean_sci_8gr",
+    "metric_display_name": "Average Student Proficiency, Science, Grade 8",
+    "n": "489"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "attendance_hs_all",
+    "metric_display_name": "Average Student Attendance",
+    "n": "498"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "ccr_4yr_all",
+    "metric_display_name": "4-Year College and Career Readiness - All Students",
+    "n": "418"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "ccr_4yr_allea",
+    "metric_display_name": "4-Year College and Career Readiness - Asian",
+    "n": "340"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "ccr_4yr_alleb",
+    "metric_display_name": "4-Year College and Career Readiness - Black",
+    "n": "406"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "ccr_4yr_alleh",
+    "metric_display_name": "4-Year College and Career Readiness - Hispanic or Latinx",
+    "n": "417"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "ccr_4yr_allei",
+    "metric_display_name": "4-Year College and Career Readiness - Native American",
+    "n": "237"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "ccr_4yr_allem",
+    "metric_display_name": "4-Year College and Career Readiness - Multiracial",
+    "n": "215"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "ccr_4yr_allep",
+    "metric_display_name": "4-Year College and Career Readiness - Native Hawaiian or Pacific Islander",
+    "n": "159"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "ccr_4yr_allew",
+    "metric_display_name": "4-Year College and Career Readiness - White",
+    "n": "362"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "ccr_4yr_allgf",
+    "metric_display_name": "4-Year College and Career Readiness - Female",
+    "n": "413"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "ccr_4yr_allgm",
+    "metric_display_name": "4-Year College and Career Readiness - Male",
+    "n": "408"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "ccr_4yr_allgx",
+    "metric_display_name": "4-Year College and Career Readiness - Neither Female nor Male",
+    "n": "22"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "ccr_6yr_all",
+    "metric_display_name": "6-Year College and Career Readiness - All Students",
+    "n": "413"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "chronic_absent_hs_all",
+    "metric_display_name": "Percentage of Students with >90% Attendance",
+    "n": "498"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "chronic_absent_hs_allea",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Asian",
+    "n": "452"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "chronic_absent_hs_alleb",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Black",
+    "n": "492"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "chronic_absent_hs_alleh",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Hispanic",
+    "n": "497"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "chronic_absent_hs_allei",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Native American",
+    "n": "455"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "chronic_absent_hs_allem",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Multiracial",
+    "n": "399"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "chronic_absent_hs_allep",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Native Hawaiian or Pacific Islander",
+    "n": "343"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "chronic_absent_hs_allew",
+    "metric_display_name": "Percentage of Students with >90% Attendance - White",
+    "n": "485"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "chronic_absent_hs_allgf",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Female",
+    "n": "492"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "chronic_absent_hs_allgm",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Male",
+    "n": "488"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "chronic_absent_hs_allgx",
+    "metric_display_name": "Percentage of Students with >90% Attendance - Neither Female nor Male",
+    "n": "84"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "cohort_pct_act_engl_all",
+    "metric_display_name": "% of cohort who took the ACT English exam",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "cohort_pct_act_math_all",
+    "metric_display_name": "% of cohort who took the ACT Math exam",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "cohort_pct_act_read_all",
+    "metric_display_name": "% of cohort who took the ACT Reading exam",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "cohort_pct_act_scie_all",
+    "metric_display_name": "% of cohort who took the ACT Science exam",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr1",
+    "metric_display_name": "10+ Credits in 1st Year - All Students",
+    "n": "504"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr1ea",
+    "metric_display_name": "10+ Credits in 1st Year - Asian",
+    "n": "379"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr1eb",
+    "metric_display_name": "10+ Credits in 1st Year - Black",
+    "n": "494"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr1eh",
+    "metric_display_name": "10+ Credits in 1st Year - Hispanic or Latinx",
+    "n": "503"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr1ei",
+    "metric_display_name": "10+ Credits in 1st Year - Native American",
+    "n": "276"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr1em",
+    "metric_display_name": "10+ Credits in 1st Year - Multiracial",
+    "n": "246"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr1ep",
+    "metric_display_name": "10+ Credits in 1st Year - Native Hawaiian or Pacific Islander",
+    "n": "156"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr1ew",
+    "metric_display_name": "10+ Credits in 1st Year - White",
+    "n": "400"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr1gf",
+    "metric_display_name": "10+ Credits in 1st Year - Female",
+    "n": "498"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr1gm",
+    "metric_display_name": "10+ Credits in 1st Year - Male",
+    "n": "494"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr1gx",
+    "metric_display_name": "10+ Credits in 1st Year - Neither Female nor Male",
+    "n": "18"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr1_low_sc",
+    "metric_display_name": "10+ Credits in 1st Year - School's Lowest Third",
+    "n": "504"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr2",
+    "metric_display_name": "10+ Credits in 2nd Year - All Students",
+    "n": "501"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr2ea",
+    "metric_display_name": "10+ Credits in 2nd Year - Asian",
+    "n": "369"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr2eb",
+    "metric_display_name": "10+ Credits in 2nd Year - Black",
+    "n": "487"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr2eh",
+    "metric_display_name": "10+ Credits in 2nd Year - Hispanic or Latinx",
+    "n": "500"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr2ei",
+    "metric_display_name": "10+ Credits in 2nd Year - Native American",
+    "n": "283"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr2em",
+    "metric_display_name": "10+ Credits in 2nd Year - Multiracial",
+    "n": "261"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr2ep",
+    "metric_display_name": "10+ Credits in 2nd Year - Native Hawaiian or Pacific Islander",
+    "n": "157"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr2ew",
+    "metric_display_name": "10+ Credits in 2nd Year - White",
+    "n": "410"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr2gf",
+    "metric_display_name": "10+ Credits in 2nd Year - Female",
+    "n": "493"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr2gm",
+    "metric_display_name": "10+ Credits in 2nd Year - Male",
+    "n": "489"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr2gx",
+    "metric_display_name": "10+ Credits in 2nd Year - Neither Female nor Male",
+    "n": "28"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr2_low_sc",
+    "metric_display_name": "10+ Credits in 2nd Year - School's Lowest Third",
+    "n": "500"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr3",
+    "metric_display_name": "10+ Credits in 3rd Year - All Students",
+    "n": "498"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr3ea",
+    "metric_display_name": "10+ Credits in 3rd Year - Asian",
+    "n": "374"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr3eb",
+    "metric_display_name": "10+ Credits in 3rd Year - Black",
+    "n": "485"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr3eh",
+    "metric_display_name": "10+ Credits in 3rd Year - Hispanic",
+    "n": "497"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr3ei",
+    "metric_display_name": "10+ Credits in 3rd Year - Native American",
+    "n": "284"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr3em",
+    "metric_display_name": "10+ Credits in 3rd Year - Multiracial",
+    "n": "236"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr3ep",
+    "metric_display_name": "10+ Credits in 3rd Year - Native Hawaiian or Pacific Islander",
+    "n": "157"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr3ew",
+    "metric_display_name": "10+ Credits in 3rd Year - White",
+    "n": "400"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr3gf",
+    "metric_display_name": "10+ Credits in 3rd Year - Female",
+    "n": "492"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr3gm",
+    "metric_display_name": "10+ Credits in 3rd Year - Male",
+    "n": "482"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr3gx",
+    "metric_display_name": "10+ Credits in 3rd Year - Neither Female nor Male",
+    "n": "30"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "credit_10_pct_yr3_low_sc",
+    "metric_display_name": "10+ Credits in 3rd Year - School's Lowest Third",
+    "n": "497"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_4_all",
+    "metric_display_name": "4-Year Graduation Rate - All Students",
+    "n": "488"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_4_allea",
+    "metric_display_name": "4-Year Graduation Rate - Asian",
+    "n": "371"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_4_alleb",
+    "metric_display_name": "4-Year Graduation Rate - Black",
+    "n": "472"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_4_alleh",
+    "metric_display_name": "4-Year Graduation Rate - Hispanic or Latinx",
+    "n": "487"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_4_allei",
+    "metric_display_name": "4-Year Graduation Rate - Native American",
+    "n": "269"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_4_allem",
+    "metric_display_name": "4-Year Graduation Rate - Multiracial",
+    "n": "238"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_4_allep",
+    "metric_display_name": "4-Year Graduation Rate - Native Hawaiian or Pacific Islander",
+    "n": "178"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_4_allew",
+    "metric_display_name": "4-Year Graduation Rate - White",
+    "n": "398"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_4_allgf",
+    "metric_display_name": "4-Year Graduation Rate - Female",
+    "n": "482"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_4_allgm",
+    "metric_display_name": "4-Year Graduation Rate - Male",
+    "n": "476"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_4_allgx",
+    "metric_display_name": "4-Year Graduation Rate - Neither Female nor Male",
+    "n": "23"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_4_cap5yr",
+    "metric_display_name": "4-Year Graduation Rate - Special Class, Integrated Co-Teaching, or SETSS",
+    "n": "482"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_4_ell5yr",
+    "metric_display_name": "4-Year Graduation Rate - English Language Learners",
+    "n": "468"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_4_nonnysaa_all",
+    "metric_display_name": "4-Year Graduation Rate - Excluding NYSAA",
+    "n": "488"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_6_all",
+    "metric_display_name": "6-Year Graduation Rate - All Students",
+    "n": "473"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_6_allea",
+    "metric_display_name": "6-Year Graduation Rate - Asian",
+    "n": "372"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_6_alleb",
+    "metric_display_name": "6-Year Graduation Rate - Black",
+    "n": "464"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_6_alleh",
+    "metric_display_name": "6-Year Graduation Rate - Hispanic or Latinx",
+    "n": "473"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_6_allei",
+    "metric_display_name": "6-Year Graduation Rate - Native American",
+    "n": "272"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_6_allem",
+    "metric_display_name": "6-Year Graduation Rate - Multiracial",
+    "n": "194"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_6_allep",
+    "metric_display_name": "6-Year Graduation Rate - Native Hawaiian or Pacific Islander",
+    "n": "188"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_6_allew",
+    "metric_display_name": "6-Year Graduation Rate - White",
+    "n": "384"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_6_allgf",
+    "metric_display_name": "6-Year Graduation Rate - Female",
+    "n": "468"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_6_allgm",
+    "metric_display_name": "6-Year Graduation Rate - Male",
+    "n": "462"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_6_allgx",
+    "metric_display_name": "6-Year Graduation Rate - Neither Female nor Male",
+    "n": "15"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "grad_pct_6_nonnysaa_all",
+    "metric_display_name": "6-Year Graduation Rate - Excluding NYSAA",
+    "n": "473"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "lre_all",
+    "metric_display_name": "Movement of Students with IEPs to Less Restrictive Environments",
+    "n": "505"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_act_engl_all",
+    "metric_display_name": "Average score of students in the current cohort who took the ACT English exam",
+    "n": "123"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_act_math_all",
+    "metric_display_name": "Average score of students in the current cohort who took the ACT Math exam",
+    "n": "123"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_act_read_all",
+    "metric_display_name": "Average score of students in the current cohort who took the ACT Reading exam",
+    "n": "123"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_act_scie_all",
+    "metric_display_name": "Average score of students in the current cohort who took the ACT Science exam",
+    "n": "123"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_algtcc",
+    "metric_display_name": "Average Regents Score - Algebra II",
+    "n": "440"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_cap_englcc",
+    "metric_display_name": "Average Regents Score for Students with IEPs - English",
+    "n": "494"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_cap_glob",
+    "metric_display_name": "Average Regents Score for Students with IEPs - Global History",
+    "n": "450"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_cap_hist",
+    "metric_display_name": "Average Regents Score for Students with IEPs - US History",
+    "n": "450"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_cap_intacc",
+    "metric_display_name": "Average Regents Score for Students with IEPs - Algebra I",
+    "n": "471"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_cap_livn",
+    "metric_display_name": "Average Regents Score for Students with IEPs - Living Environment/Biology",
+    "n": "461"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_chem",
+    "metric_display_name": "Average Regents Score - Chemistry",
+    "n": "360"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_ell_englcc",
+    "metric_display_name": "Average Regents Score for English Lang. Learners - English",
+    "n": "487"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_ell_glob",
+    "metric_display_name": "Average Regents Score for English Lang. Learners - Global History",
+    "n": "448"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_ell_hist",
+    "metric_display_name": "Average Regents Score for English Lang. Learners - US History",
+    "n": "445"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_ell_intacc",
+    "metric_display_name": "Average Regents Score for English Lang. Learners - Algebra I",
+    "n": "470"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_ell_livn",
+    "metric_display_name": "Average Regents Score for English Lang. Learners - Living Environment/Biology",
+    "n": "458"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_englcc",
+    "metric_display_name": "Average Regents Score - English",
+    "n": "497"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_esci",
+    "metric_display_name": "Average Regents Score - Earth and Space Sciences",
+    "n": "376"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_geomcc",
+    "metric_display_name": "Average Regents Score - Geometry",
+    "n": "452"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_glob",
+    "metric_display_name": "Average Regents Score - Global History",
+    "n": "483"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_hist",
+    "metric_display_name": "Average Regents Score - US History",
+    "n": "472"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_intacc",
+    "metric_display_name": "Average Regents Score - Algebra I",
+    "n": "497"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_livn",
+    "metric_display_name": "Average Regents Score - Living Environment/Biology",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_lote",
+    "metric_display_name": "Average Regents Score - Languages Other Than English",
+    "n": "382"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_phys",
+    "metric_display_name": "Average Regents Score - Physics",
+    "n": "178"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_sat_math_all",
+    "metric_display_name": "Average score of students in the current cohort who took the SAT Math exam",
+    "n": "448"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "mean_score_sat_writ_all",
+    "metric_display_name": "Average score of students in the current cohort who took the SAT Reading and Writing exam",
+    "n": "448"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "met_reg_compl_all",
+    "metric_display_name": "Average Completion Rate for Remaining Regents",
+    "n": "465"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "met_reg_compl_allea",
+    "metric_display_name": "Average Completion Rate for Remaining Regents - Asian",
+    "n": "389"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "met_reg_compl_alleb",
+    "metric_display_name": "Average Completion Rate for Remaining Regents - Black",
+    "n": "458"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "met_reg_compl_alleh",
+    "metric_display_name": "Average Completion Rate for Remaining Regents - Hispanic or Latinx",
+    "n": "464"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "met_reg_compl_allei",
+    "metric_display_name": "Average Completion Rate for Remaining Regents - Native American",
+    "n": "357"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "met_reg_compl_allem",
+    "metric_display_name": "Average Completion Rate for Remaining Regents - Multiracial",
+    "n": "307"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "met_reg_compl_allep",
+    "metric_display_name": "Average Completion Rate for Remaining Regents - Native Hawaiian or Pacific Islander",
+    "n": "216"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "met_reg_compl_allew",
+    "metric_display_name": "Average Completion Rate for Remaining Regents - White",
+    "n": "423"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "met_reg_compl_allgf",
+    "metric_display_name": "Average Completion Rate for Remaining Regents - Female",
+    "n": "458"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "met_reg_compl_allgm",
+    "metric_display_name": "Average Completion Rate for Remaining Regents - Male",
+    "n": "453"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "met_reg_compl_allgx",
+    "metric_display_name": "Average Completion Rate for Remaining Regents - Neither Female nor Male",
+    "n": "49"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_4_all",
+    "metric_display_name": "4-Year High School Persistence Rate",
+    "n": "488"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_4_allea",
+    "metric_display_name": "4-Year High School Persistence Rate - Asian",
+    "n": "371"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_4_alleb",
+    "metric_display_name": "4-Year High School Persistence Rate - Black",
+    "n": "474"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_4_alleh",
+    "metric_display_name": "4-Year High School Persistence Rate - Hispanic",
+    "n": "489"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_4_allei",
+    "metric_display_name": "4-Year High School Persistence Rate - Native American",
+    "n": "270"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_4_allem",
+    "metric_display_name": "4-Year High School Persistence Rate - Multiracial",
+    "n": "238"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_4_allep",
+    "metric_display_name": "4-Year High School Persistence Rate - Native Hawaiian or Pacific Islander",
+    "n": "179"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_4_allew",
+    "metric_display_name": "4-Year High School Persistence Rate - White",
+    "n": "399"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_4_allgf",
+    "metric_display_name": "4-Year High School Persistence Rate - Female",
+    "n": "484"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_4_allgm",
+    "metric_display_name": "4-Year High School Persistence Rate - Male",
+    "n": "478"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_4_allgx",
+    "metric_display_name": "4-Year High School Persistence Rate - Neither Female nor Male",
+    "n": "23"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_6_all",
+    "metric_display_name": "6-Year High School Persistence Rate",
+    "n": "473"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_6_allea",
+    "metric_display_name": "6-Year High School Persistence Rate - Asian",
+    "n": "372"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_6_alleb",
+    "metric_display_name": "6-Year High School Persistence Rate - Black",
+    "n": "464"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_6_alleh",
+    "metric_display_name": "6-Year High School Persistence Rate - Hispanic",
+    "n": "473"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_6_allei",
+    "metric_display_name": "6-Year High School Persistence Rate - Native American",
+    "n": "272"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_6_allem",
+    "metric_display_name": "6-Year High School Persistence Rate - Multiracial",
+    "n": "194"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_6_allep",
+    "metric_display_name": "6-Year High School Persistence Rate - Native Hawaiian or Pacific Islander",
+    "n": "188"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_6_allew",
+    "metric_display_name": "6-Year High School Persistence Rate - White",
+    "n": "384"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_6_allgf",
+    "metric_display_name": "6-Year High School Persistence Rate - Female",
+    "n": "468"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_6_allgm",
+    "metric_display_name": "6-Year High School Persistence Rate - Male",
+    "n": "462"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nondropout_6_allgx",
+    "metric_display_name": "6-Year High School Persistence Rate - Neither Female nor Male",
+    "n": "15"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "nyseslat_all",
+    "metric_display_name": "ELL Progress",
+    "n": "483"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_18mo_all",
+    "metric_display_name": "Postsecondary Enrollment Rate - 18 Months",
+    "n": "473"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_18mo_coll_2yr_all",
+    "metric_display_name": "Postsecondary Enrollment in CUNY 2-Year (18 months)",
+    "n": "473"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_18mo_coll_4yr_all",
+    "metric_display_name": "Postsecondary Enrollment in CUNY 4-Year (18 months)",
+    "n": "473"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_18mo_coll_oost_all",
+    "metric_display_name": "Postsecondary Enrollment in Out of State Non-Profit (18 months)",
+    "n": "473"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_18mo_coll_prft_all",
+    "metric_display_name": "Postsecondary Enrollment in For-Profit (18 months)",
+    "n": "473"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_18mo_coll_priv_all",
+    "metric_display_name": "Postsecondary Enrollment in NYS Private Non-Profit (18 months)",
+    "n": "473"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_18mo_coll_publ_all",
+    "metric_display_name": "Postsecondary Enrollment in NYS Public (18 months)",
+    "n": "473"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_18mo_pub_svc_all",
+    "metric_display_name": "Postsecondary Enrollment in Public Service (18 months)",
+    "n": "473"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_18mo_vocat_all",
+    "metric_display_name": "Postsecondary Enrollment in Vocational Program (18 months)",
+    "n": "473"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_all",
+    "metric_display_name": "Postsecondary Enrollment Rate - 6 Months",
+    "n": "480"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_allea",
+    "metric_display_name": "Postsecondary Enrollment Rate - 6 Months - Asian",
+    "n": "366"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_alleb",
+    "metric_display_name": "Postsecondary Enrollment Rate - 6 Months - Black",
+    "n": "470"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_alleh",
+    "metric_display_name": "Postsecondary Enrollment Rate - 6 Months - Hispanic or Latinx",
+    "n": "478"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_allei",
+    "metric_display_name": "Postsecondary Enrollment Rate - 6 Months - Native American",
+    "n": "280"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_allem",
+    "metric_display_name": "Postsecondary Enrollment Rate - 6 Months - Multiracial",
+    "n": "182"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_allep",
+    "metric_display_name": "Postsecondary Enrollment Rate - 6 Months - Native Hawaiian or Pacific Islander",
+    "n": "193"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_allew",
+    "metric_display_name": "Postsecondary Enrollment Rate - 6 Months - White",
+    "n": "377"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_allgf",
+    "metric_display_name": "Postsecondary Enrollment Rate - 6 Months - Female",
+    "n": "472"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_allgm",
+    "metric_display_name": "Postsecondary Enrollment Rate - 6 Months - Male",
+    "n": "470"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_allgx",
+    "metric_display_name": "Postsecondary Enrollment Rate - 6 Months - Neither Female nor Male",
+    "n": "29"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_coll_2yr_all",
+    "metric_display_name": "Postsecondary Enrollment in CUNY 2-Year (6 months)",
+    "n": "480"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_coll_4yr_all",
+    "metric_display_name": "Postsecondary Enrollment in CUNY 4-Year (6 months)",
+    "n": "480"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_coll_oost_all",
+    "metric_display_name": "Postsecondary Enrollment in Out of State Non-Profit (6 months)",
+    "n": "480"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_coll_prft_all",
+    "metric_display_name": "Postsecondary Enrollment in For-Profit (6 months)",
+    "n": "480"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_coll_priv_all",
+    "metric_display_name": "Postsecondary Enrollment in NYS Private Non-Profit (6 months)",
+    "n": "480"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_coll_publ_all",
+    "metric_display_name": "Postsecondary Enrollment in NYS Public (6 months)",
+    "n": "480"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_other_all",
+    "metric_display_name": "Postsecondary Enrollment in Other (6 months)",
+    "n": "480"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_pub_svc_all",
+    "metric_display_name": "Postsecondary Enrollment in Public Service (6 months)",
+    "n": "480"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cer_6mo_vocat_all",
+    "metric_display_name": "Postsecondary Enrollment in Vocational Program (6 months)",
+    "n": "480"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_clg_rdy_act_engl_all",
+    "metric_display_name": "% of students in the current cohort who took the ACT English exam who scored 20+",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_clg_rdy_act_math_all",
+    "metric_display_name": "% of students in the current cohort who took the ACT Math exam who scored 21+",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_clg_rdy_sat_math_all",
+    "metric_display_name": "% of students in the current cohort who took the SAT Math exam who passed the college ready threshold",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_clg_rdy_sat_writ_all",
+    "metric_display_name": "% of students in the current cohort who took the SAT Reading and Writing exam and scored 480+",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_college_ready_algtcc",
+    "metric_display_name": "% of students who took the Algebra II Regents exam and are college ready (scored 65+)",
+    "n": "440"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_college_ready_engl",
+    "metric_display_name": "% of students who took the English Regents exam and are college ready (scored 70+)",
+    "n": "497"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_college_ready_geomcc",
+    "metric_display_name": "% of students who took the Geometry Regents exam and are college ready (scored 70+)",
+    "n": "452"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_college_ready_inta",
+    "metric_display_name": "% of students who took the Algebra I Regents exam and are college ready (scored 70+)",
+    "n": "497"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cpci_all",
+    "metric_display_name": "College and Career Preparatory Course Index",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cpci_allea",
+    "metric_display_name": "College and Career Preparatory Course Index - Asian",
+    "n": "371"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cpci_alleb",
+    "metric_display_name": "College and Career Preparatory Course Index - Black",
+    "n": "474"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cpci_alleh",
+    "metric_display_name": "College and Career Preparatory Course Index - Hispanic or Latinx",
+    "n": "489"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cpci_allei",
+    "metric_display_name": "College and Career Preparatory Course Index - Native American",
+    "n": "270"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cpci_allem",
+    "metric_display_name": "College and Career Preparatory Course Index - Multiracial",
+    "n": "240"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cpci_allep",
+    "metric_display_name": "College and Career Preparatory Course Index - Native Hawaiian or Pacific Islander",
+    "n": "179"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cpci_allew",
+    "metric_display_name": "College and Career Preparatory Course Index - White",
+    "n": "399"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cpci_allgf",
+    "metric_display_name": "College and Career Preparatory Course Index - Female",
+    "n": "484"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cpci_allgm",
+    "metric_display_name": "College and Career Preparatory Course Index - Male",
+    "n": "478"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cpci_allgx",
+    "metric_display_name": "College and Career Preparatory Course Index - Neither Female nor Male",
+    "n": "23"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cpci_ap_all",
+    "metric_display_name": "% Scoring 3+ on any AP Exam",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cpci_cpcc_all",
+    "metric_display_name": "% Passing a NYCPS-certified CPCC Course",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cpci_cte_exam_all",
+    "metric_display_name": "% Passing an Industry-Recognized Technical Assessment",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cpci_ib_all",
+    "metric_display_name": "% Scoring 4+ on any IB Exam",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cpci_other_college_all",
+    "metric_display_name": "% Earning a Grade of 'C' or Higher for College Credit",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_cpci_regents_all",
+    "metric_display_name": "% Scoring 65+ on Alg2, Chem, or Phys Regents Exam",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_degree_arts_4yr_all",
+    "metric_display_name": "% Earning a Diploma with an Arts Endorsement",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_degree_cte_4yr_all",
+    "metric_display_name": "% Earning a Diploma with a CTE Endorsement",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_degree_reg_4yr_all",
+    "metric_display_name": "% Attaining Regents Diploma (4 year)",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_degree_reg_6yr_all",
+    "metric_display_name": "% Attaining Regents Diploma (6 year)",
+    "n": "473"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_regents_pass_algtcc",
+    "metric_display_name": "% of students who took the Algebra II Regents exam in the current year who scored 65+",
+    "n": "440"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_regents_pass_chem",
+    "metric_display_name": "% of students who took the Chemistry Regents in the current year who scored 65+",
+    "n": "360"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_regents_pass_engl",
+    "metric_display_name": "% of students who took the English Regents exam in the current year who scored 65+",
+    "n": "497"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_regents_pass_esci",
+    "metric_display_name": "% of students who took the Earth and Space Sciences Regents in the current year who scored 65+",
+    "n": "376"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_regents_pass_geomcc",
+    "metric_display_name": "% of students who took the Geometry Regents exam in the current year who scored 65+",
+    "n": "452"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_regents_pass_glob",
+    "metric_display_name": "% of students who took the Global History Regents in the current year who scored 65+",
+    "n": "483"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_regents_pass_hist",
+    "metric_display_name": "% of students who took the US History Regents in the current year who scored 65+",
+    "n": "472"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_regents_pass_inta",
+    "metric_display_name": "% of students who took the Algebra I Regents exam in the current year who scored 65+",
+    "n": "497"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_regents_pass_livn",
+    "metric_display_name": "% of students who took the Living Environment/Biology Regents in the current year who scored 65+",
+    "n": "490"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_regents_pass_lote",
+    "metric_display_name": "% of students who took a Languages Other Than English Regents in the current year who scored 65+",
+    "n": "382"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "pct_regents_pass_phys",
+    "metric_display_name": "% of students who took the Physics Regents in the current year who scored 65+",
+    "n": "178"
+  },
+  {
+    "report_type": "HS",
+    "metric_variable_name": "persist3_4yr_all",
+    "metric_display_name": "College Persistence",
+    "n": "473"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "attend_increase_mean_all",
+    "metric_display_name": "Average Change in Student Attendance",
+    "n": "49"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "ccr_6yr_all",
+    "metric_display_name": "Transfer School College and Career Readiness - All Students",
+    "n": "49"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "ccr_6yr_growth_all",
+    "metric_display_name": "Growth in Transfer School College and Career Readiness - All Students",
+    "n": "49"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "ccr_6yr_growth_oa_uc",
+    "metric_display_name": "Growth in Transfer School College and Career Readiness - Overage/Under-Credited Students",
+    "n": "49"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "ccr_6yr_oa_uc",
+    "metric_display_name": "Transfer School College and Career Readiness - Overage/Under-Credited Students",
+    "n": "49"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "cohort_pct_act_engl_all",
+    "metric_display_name": "% of students in the current cohort who took the ACT English exam",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "cohort_pct_act_math_all",
+    "metric_display_name": "% of students in the current cohort who took the ACT Math exam",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "cohort_pct_act_read_all",
+    "metric_display_name": "% of students in the current cohort who took the ACT Reading exam",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "cohort_pct_act_scie_all",
+    "metric_display_name": "% of students in the current cohort who took the ACT Science exam",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "cohort_pct_sat_math_all",
+    "metric_display_name": "% of students in the current cohort who took the SAT Math exam",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "cohort_pct_sat_writ_all",
+    "metric_display_name": "% of students in the current cohort who took the SAT Reading and Writing exam",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "credit_mean_ac0_11",
+    "metric_display_name": "Credit Accumulation Per Year, Students Beginning with 0.00 - 11.00 Credits",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "credit_mean_ac11_22",
+    "metric_display_name": "Credit Accumulation Per Year, Students Beginning with 11.01 - 22.00 Credits",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "credit_mean_ac22_33",
+    "metric_display_name": "Credit Accumulation Per Year, Students Beginning with 22.01 - 33.00 Credits",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "credit_mean_ac33_38",
+    "metric_display_name": "Credit Accumulation Per Year, Students Beginning with 33.01 - 38.00 Credits",
+    "n": "56"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_all",
+    "metric_display_name": "Transfer School Graduation Rate",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_allea",
+    "metric_display_name": "Transfer School Graduation Rate - Asian",
+    "n": "41"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_alleb",
+    "metric_display_name": "Transfer School Graduation Rate - Black",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_alleh",
+    "metric_display_name": "Transfer School Graduation Rate - Hispanic or Latinx",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_allei",
+    "metric_display_name": "Transfer School Graduation Rate - Native American",
+    "n": "37"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_allem",
+    "metric_display_name": "Transfer School Graduation Rate - Multiracial",
+    "n": "15"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_allep",
+    "metric_display_name": "Transfer School Graduation Rate - Native Hawaiian or Pacific Islander",
+    "n": "14"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_allew",
+    "metric_display_name": "Transfer School Graduation Rate - White",
+    "n": "55"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_allgf",
+    "metric_display_name": "Transfer School Graduation Rate - Female",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_allgm",
+    "metric_display_name": "Transfer School Graduation Rate - Male",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_allgx",
+    "metric_display_name": "Transfer School Graduation Rate - Neither Female nor Male",
+    "n": "2"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_bh_oa",
+    "metric_display_name": "Transfer School Graduation Rate - Overage/Under-Credited Black or Hispanic Males",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_cap7yr",
+    "metric_display_name": "Transfer School Graduation Rate - Special Class, Integrated Co-Teaching, SETSS",
+    "n": "55"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_ell7yr",
+    "metric_display_name": "Transfer School Graduation Rate - English Language Learners",
+    "n": "56"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_oauc_mar",
+    "metric_display_name": "Transfer School Graduation Rate - Most-at-Risk Overage/Under-Credited Students",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_oauc_non",
+    "metric_display_name": "Transfer School Graduation Rate - Non-Overage/Under-Credited Students",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_oauc_reg",
+    "metric_display_name": "Transfer School Graduation Rate - Other Overage/Under-Credited Students",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "grad_pct_6_overage",
+    "metric_display_name": "Transfer School Graduation Rate - Overage/Under-Credited",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "lre_all",
+    "metric_display_name": "Movement of Students with IEPs to Less Restrictive Environments",
+    "n": "56"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_act_engl_all",
+    "metric_display_name": "Average Score ACT English",
+    "n": "1"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_act_math_all",
+    "metric_display_name": "Average Score ACT Math",
+    "n": "1"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_act_read_all",
+    "metric_display_name": "Average Score ACT Reading",
+    "n": "1"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_act_scie_all",
+    "metric_display_name": "Average Score ACT Science",
+    "n": "1"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_algtcc",
+    "metric_display_name": "Average Regents Score - Algebra II",
+    "n": "16"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_cap_englcc",
+    "metric_display_name": "Average Regents Score for Students with IEPs - English",
+    "n": "55"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_cap_glob",
+    "metric_display_name": "Average Regents Score for Students with IEPs - Global History",
+    "n": "48"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_cap_hist",
+    "metric_display_name": "Average Regents Score for Students with IEPs - US History",
+    "n": "46"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_cap_intacc",
+    "metric_display_name": "Average Regents Score for Students with IEPs - Algebra I",
+    "n": "49"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_cap_livn",
+    "metric_display_name": "Average Regents Score for Students with IEPs - Living Environment/Biology",
+    "n": "48"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_chem",
+    "metric_display_name": "Average Regents Score - Chemistry",
+    "n": "8"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_ell_englcc",
+    "metric_display_name": "Average Regents Score for English Lang. Learners - English",
+    "n": "56"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_ell_glob",
+    "metric_display_name": "Average Regents Score for English Lang. Learners - Global History",
+    "n": "49"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_ell_hist",
+    "metric_display_name": "Average Regents Score for English Lang. Learners - US History",
+    "n": "49"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_ell_intacc",
+    "metric_display_name": "Average Regents Score for English Lang. Learners - Algebra I",
+    "n": "48"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_ell_livn",
+    "metric_display_name": "Average Regents Score for English Lang. Learners - Living Environment/Biology",
+    "n": "49"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_englcc",
+    "metric_display_name": "Average Regents Score - English",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_esci",
+    "metric_display_name": "Average Regents Score - Earth and Space Sciences",
+    "n": "31"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_geomcc",
+    "metric_display_name": "Average Regents Score - Geometry",
+    "n": "32"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_glob",
+    "metric_display_name": "Average Regents Score - Global History",
+    "n": "54"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_hist",
+    "metric_display_name": "Average Regents Score - US History",
+    "n": "54"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_intacc",
+    "metric_display_name": "Average Regents Score - Algebra I",
+    "n": "53"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_livn",
+    "metric_display_name": "Average Regents Score - Living Environment/Biology",
+    "n": "54"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_lote",
+    "metric_display_name": "Average Regents Score - Languages Other Than English",
+    "n": "37"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_sat_math_all",
+    "metric_display_name": "Average Score SAT Math",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "mean_score_sat_writ_all",
+    "metric_display_name": "Average score of students in the current cohort who took the SAT Reading and Writing exam",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "met_reg_compl_all",
+    "metric_display_name": "Average Completion Rate for Remaining Regents",
+    "n": "49"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "nondropout_6_all",
+    "metric_display_name": "HST Persistence Rate",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "nyseslat_all",
+    "metric_display_name": "ELL Progress",
+    "n": "51"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_18mo_all",
+    "metric_display_name": "Postsecondary Enrollment Rate - 18 Months",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_18mo_coll_2yr_all",
+    "metric_display_name": "Postsecondary Enrollment in CUNY 2-Year (18 months)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_18mo_coll_4yr_all",
+    "metric_display_name": "Postsecondary Enrollment in CUNY 4-Year (18 months)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_18mo_coll_oost_all",
+    "metric_display_name": "Postsecondary Enrollment in Out of State Non-Profit (18 months)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_18mo_coll_prft_all",
+    "metric_display_name": "Postsecondary Enrollment in For-Profit (18 months)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_18mo_coll_priv_all",
+    "metric_display_name": "Postsecondary Enrollment in NYS Private Non-Profit (18 months)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_18mo_coll_publ_all",
+    "metric_display_name": "Postsecondary Enrollment in NYS Public (18 months)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_18mo_pub_svc_all",
+    "metric_display_name": "Postsecondary Enrollment in Public Service (18 months)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_18mo_vocat_all",
+    "metric_display_name": "Postsecondary Enrollment in Vocational Program (18 months)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_6mo_all",
+    "metric_display_name": "Postsecondary Enrollment Rate - 6 Months",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_6mo_coll_2yr_all",
+    "metric_display_name": "Postsecondary Enrollment in CUNY 2-Year (6 months)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_6mo_coll_4yr_all",
+    "metric_display_name": "Postsecondary Enrollment in CUNY 4-Year (6 months)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_6mo_coll_oost_all",
+    "metric_display_name": "Postsecondary Enrollment in Out of State Non-Profit (6 months)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_6mo_coll_prft_all",
+    "metric_display_name": "Postsecondary Enrollment in For-Profit (6 months)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_6mo_coll_priv_all",
+    "metric_display_name": "Postsecondary Enrollment in NYS Private Non-Profit (6 months)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_6mo_coll_publ_all",
+    "metric_display_name": "Postsecondary Enrollment in NYS Public (6 months)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_6mo_oa_uc",
+    "metric_display_name": "Postsecondary Enrollment Rate - 6 Months - Overage/Under-Credited Students",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_6mo_other_all",
+    "metric_display_name": "Postsecondary Enrollment in Other (6 months)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_6mo_pub_svc_all",
+    "metric_display_name": "Postsecondary Enrollment in Public Service (6 months)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cer_6mo_vocat_all",
+    "metric_display_name": "Postsecondary Enrollment in Vocational Program (6 months)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_clg_rdy_act_engl_all",
+    "metric_display_name": "% of students in the current cohort who took the ACT English exam who scored 20+",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_clg_rdy_act_math_all",
+    "metric_display_name": "% of students in the current cohort who took the ACT Math exam who scored 21+",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_clg_rdy_sat_math_all",
+    "metric_display_name": "% of students in the current cohort who took the SAT Math exam who passed the college ready threshold",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_clg_rdy_sat_writ_all",
+    "metric_display_name": "% of students in the current cohort who took the SAT Reading and Writing exam and scored 480+",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_college_ready_algtcc",
+    "metric_display_name": "% of students who took the Algebra II Regents exam and are college ready (scored 65+)",
+    "n": "16"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_college_ready_engl",
+    "metric_display_name": "% of students who took the English Regents exam and are college ready (scored 70+)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_college_ready_geomcc",
+    "metric_display_name": "% of students who took the Geometry Regents exam and are college ready (scored 70+)",
+    "n": "32"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_college_ready_inta",
+    "metric_display_name": "% of students who took the Algebra I Regents exam and are college ready (scored 70+)",
+    "n": "53"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cpci_all",
+    "metric_display_name": "College and Career Preparatory Course Index",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cpci_ap_all",
+    "metric_display_name": "% Scoring 3+ on any AP Exam",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cpci_cpcc_all",
+    "metric_display_name": "% Passing a NYCPS-certified CPCC Course",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cpci_cte_exam_all",
+    "metric_display_name": "% Passing an Industry-Recognized Technical Assessment",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cpci_ib_all",
+    "metric_display_name": "% Scoring 4+ on any IB Exam",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cpci_oa_uc",
+    "metric_display_name": "College and Career Preparatory Course Index - Overage/Under-Credited Students",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cpci_other_college_all",
+    "metric_display_name": "% Earning a Grade of 'C' or Higher for College Credit",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_cpci_regents_all",
+    "metric_display_name": "% Scoring 65+ on Alg2, Chem, or Phys Regents Exam",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_degree_reg_6yr_all",
+    "metric_display_name": "% Attaining Regents Diploma (6 year)",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_regents_pass_algtcc",
+    "metric_display_name": "% of students who took the Algebra II Regents exam in the current year who scored 65+",
+    "n": "16"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_regents_pass_chem",
+    "metric_display_name": "% Passing Regents Chemistry",
+    "n": "8"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_regents_pass_engl",
+    "metric_display_name": "% of students who took the English Regents exam in the current year who scored 65+",
+    "n": "57"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_regents_pass_esci",
+    "metric_display_name": "% Passing Regents Earth and Space Sciences",
+    "n": "31"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_regents_pass_geomcc",
+    "metric_display_name": "% of students who took the Geometry Regents exam in the current year who scored 65+",
+    "n": "32"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_regents_pass_glob",
+    "metric_display_name": "% Passing Regents Global History",
+    "n": "54"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_regents_pass_hist",
+    "metric_display_name": "% Passing Regents US History",
+    "n": "54"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_regents_pass_inta",
+    "metric_display_name": "% of students who took the Algebra I Regents exam in the current year who scored 65+",
+    "n": "53"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_regents_pass_livn",
+    "metric_display_name": "% Passing Regents Living Environment/Biology",
+    "n": "54"
+  },
+  {
+    "report_type": "HST",
+    "metric_variable_name": "pct_regents_pass_lote",
+    "metric_display_name": "% Passing Regents Languages Other Than English",
+    "n": "37"
+  }
+]

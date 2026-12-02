@@ -1,0 +1,153 @@
+{
+  "source_url": "https://infohub.nyced.org/in-our-schools/operations/lcgms",
+  "filename": "lcgms.xlsx",
+  "sha256": "c044949d5456ba7639c9d932868bfd227ef3e562b1428901853111b76cf8a58f",
+  "processed_at": "2026-12-01T23:05:41+00:00",
+  "headers": [
+    {
+      "sheet": "HTML table 1 (utf-16)",
+      "fields": [
+        "atssystemcode",
+        "locationcode",
+        "locationname",
+        "bedsnumber",
+        "managedbyname",
+        "locationtypedescription",
+        "locationcategorydescription",
+        "grades",
+        "gradesfinal",
+        "opendate",
+        "statusdescription",
+        "buildingcode",
+        "primaryaddress",
+        "city",
+        "statecode",
+        "zip",
+        "boroughblocklot",
+        "censustract",
+        "communitydistrict",
+        "councildistrict",
+        "nta",
+        "ntaname",
+        "principalname",
+        "principaltitle",
+        "principalphonenumber",
+        "faxnumber",
+        "geographicaldistrictcode",
+        "administrativedistrictcode",
+        "administrativedistrictlocationcode",
+        "administrativedistrictname",
+        "communityschoolsupname",
+        "highschoolnetworklocationcode",
+        "highschoolnetworkname",
+        "highschoolnetworksuperintendent",
+        "highschoolnetworksuperintendentemail",
+        "bcolocationcode"
+      ]
+    }
+  ],
+  "rows_read": 1904,
+  "rows_skipped": 3,
+  "distinct_dbns": 1901,
+  "operator_supplied_file": true,
+  "distinct_zips": 174,
+  "ambiguous_dbns": 0,
+  "reference_matches": [
+    {
+      "dbn": "01M015",
+      "expected": "10009",
+      "actual": [
+        "10009"
+      ],
+      "passed": true
+    },
+    {
+      "dbn": "03M163",
+      "expected": "10025",
+      "actual": [
+        "10025"
+      ],
+      "passed": true
+    },
+    {
+      "dbn": "02M001",
+      "expected": "10038",
+      "actual": [
+        "10038"
+      ],
+      "passed": true
+    },
+    {
+      "dbn": "10X226",
+      "expected": "10453",
+      "actual": [
+        "10453"
+      ],
+      "passed": true
+    },
+    {
+      "dbn": "07X001",
+      "expected": "10451",
+      "actual": [
+        "10451"
+      ],
+      "passed": true
+    },
+    {
+      "dbn": "15K029",
+      "expected": "11201",
+      "actual": [
+        "11201"
+      ],
+      "passed": true
+    },
+    {
+      "dbn": "17K092",
+      "expected": "11226",
+      "actual": [
+        "11226"
+      ],
+      "passed": true
+    },
+    {
+      "dbn": "24Q007",
+      "expected": "11373",
+      "actual": [
+        "11373"
+      ],
+      "passed": true
+    },
+    {
+      "dbn": "26Q026",
+      "expected": "11365",
+      "actual": [
+        "11365"
+      ],
+      "passed": true
+    },
+    {
+      "dbn": "30Q151",
+      "expected": "11377",
+      "actual": [
+        "11377"
+      ],
+      "passed": true
+    },
+    {
+      "dbn": "31R016",
+      "expected": "10301",
+      "actual": [
+        "10301"
+      ],
+      "passed": true
+    },
+    {
+      "dbn": "31R005",
+      "expected": "10312",
+      "actual": [
+        "10312"
+      ],
+      "passed": true
+    }
+  ]
+}

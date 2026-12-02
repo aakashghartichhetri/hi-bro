@@ -1,0 +1,7 @@
+{
+  "matched": true,
+  "actual_source": "operator-supplied LCGMS report",
+  "dbns": 1901,
+  "distinct_zips": 174,
+  "limitation": "Postal snapshot only, not an admissions roster or academic data import."
+}

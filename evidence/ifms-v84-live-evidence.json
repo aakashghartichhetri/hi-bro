@@ -1,0 +1,429 @@
+{
+  "methodology_version": "traffic-descriptive-v2",
+  "release": {
+    "mode": "live",
+    "created_at": "2026-12-02T21:02:27+00:00",
+    "school_count": 747,
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "directory_period": "fall-2026---es-directory-data-wgo.xlsx",
+    "traffic_available": true,
+    "coverage": "Reported records available from the publisher at refresh time; not an independent completeness certification.",
+    "reviewed_education_records": 0,
+    "family_reviewed_records": 0,
+    "traffic_coverage": [
+      {
+        "year": 2022,
+        "end_exclusive": "2023-01-01",
+        "crashes": 103888,
+        "pedestrian_person_rows": 9882,
+        "unmatched_pedestrian_rows": 0,
+        "missing_zip_crashes": 35112,
+        "missing_coordinate_crashes": 10807,
+        "age_known": 8717,
+        "injured_pedestrians": 8973,
+        "crash_table_reported_pedestrian_injuries": 8973,
+        "crash_table_reported_pedestrian_fatalities": 135,
+        "person_minus_crash_injury_count": 0,
+        "crash_projection_sha256": "2a93fce05c9f245d9bcc58719846c31d8d6cef9579455dffbdc363c60732f927",
+        "pedestrian_projection_sha256": "721f61d8c5071f21ceff2800c7212aa045465f0915731fa7a40182d87d0cee63"
+      },
+      {
+        "year": 2023,
+        "end_exclusive": "2024-01-01",
+        "crashes": 96608,
+        "pedestrian_person_rows": 9828,
+        "unmatched_pedestrian_rows": 0,
+        "missing_zip_crashes": 30889,
+        "missing_coordinate_crashes": 7591,
+        "age_known": 8802,
+        "injured_pedestrians": 9075,
+        "crash_table_reported_pedestrian_injuries": 9075,
+        "crash_table_reported_pedestrian_fatalities": 107,
+        "person_minus_crash_injury_count": 0,
+        "crash_projection_sha256": "9a7b3887cb37c671fae329d080bbb5855a2e73626dc04ea8d6c7d73ac26c274a",
+        "pedestrian_projection_sha256": "ec303c6df89909e22d545da6e10aec0270637c4423db6436335a14449716aae0"
+      },
+      {
+        "year": 2024,
+        "end_exclusive": "2025-01-01",
+        "crashes": 91317,
+        "pedestrian_person_rows": 10379,
+        "unmatched_pedestrian_rows": 0,
+        "missing_zip_crashes": 26100,
+        "missing_coordinate_crashes": 7619,
+        "age_known": 9251,
+        "injured_pedestrians": 9616,
+        "crash_table_reported_pedestrian_injuries": 9616,
+        "crash_table_reported_pedestrian_fatalities": 124,
+        "person_minus_crash_injury_count": 0,
+        "crash_projection_sha256": "a97c87395fcb7a06fb6e45037ecfa24ee17e89ae7a45b5702f1274625641030b",
+        "pedestrian_projection_sha256": "06b84bc477b7089bacfea9427b4092ed7a10092ff0a7958ad033595db4b80647"
+      },
+      {
+        "year": 2025,
+        "end_exclusive": "2026-01-01",
+        "crashes": 85559,
+        "pedestrian_person_rows": 9935,
+        "unmatched_pedestrian_rows": 0,
+        "missing_zip_crashes": 16916,
+        "missing_coordinate_crashes": 2641,
+        "age_known": 8881,
+        "injured_pedestrians": 9134,
+        "crash_table_reported_pedestrian_injuries": 9134,
+        "crash_table_reported_pedestrian_fatalities": 119,
+        "person_minus_crash_injury_count": 0,
+        "crash_projection_sha256": "b6ba930d5f1513046a9214d2aef0ff98695af8ead87d108c33421335f605e0f7",
+        "pedestrian_projection_sha256": "abb1c77062e23e517bebdf7eea3896ea6640719c9bc208b312273dbc650e5df1"
+      },
+      {
+        "year": 2026,
+        "end_exclusive": "2026-12-02",
+        "crashes": 76928,
+        "pedestrian_person_rows": 8925,
+        "unmatched_pedestrian_rows": 0,
+        "missing_zip_crashes": 20429,
+        "missing_coordinate_crashes": 2361,
+        "age_known": 8059,
+        "injured_pedestrians": 8251,
+        "crash_table_reported_pedestrian_injuries": 8251,
+        "crash_table_reported_pedestrian_fatalities": 91,
+        "person_minus_crash_injury_count": 0,
+        "crash_projection_sha256": "895b7cdb8b9a62c7f7b1b2b716850c736369e90039214aaa8327d9c6095bf691",
+        "pedestrian_projection_sha256": "ac38f6a3135f84a6cc5cf79a7c0e4e30edbe761a8b55a3bf7f2087e80cf5a796"
+      }
+    ],
+    "reconciliation_policy": "exact-injury-reconciliation-v1",
+    "requested_traffic_years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "withheld_traffic_periods": [],
+    "education_synced_at": "2026-12-02T21:03:54+00:00",
+    "school_quality_records": 6528,
+    "release_id": "live-2026-12-02T21:02:27+00:00-edu-2026-12-02T21:03:31+00:00-edu-2026-12-02T21:03:41+00:00-edu-2026-12-02T21:03:54+00:00-class-2026-12-02T21:09:19+00:00",
+    "class_size_synced_at": "2026-12-02T21:09:19+00:00"
+  },
+  "catalog_quality": {
+    "schools": 747,
+    "zip_count": 744,
+    "point_count": 743,
+    "borough_count": 5,
+    "minimum_catalog_size": 500,
+    "expected_school_radius_rows": 7430,
+    "actual_school_radius_rows": 7430,
+    "gates": {
+      "catalog_size": true,
+      "all_boroughs": true,
+      "zip_coverage": true,
+      "coordinate_coverage": true,
+      "school_radius_coverage": true
+    }
+  },
+  "review_notes": [
+    {
+      "topic": "School coordinate coverage",
+      "detail": "743 of 747 directory schools have usable coordinates."
+    },
+    {
+      "topic": "School ZIP coverage",
+      "detail": "744 of 747 directory schools have a reported ZIP."
+    },
+    {
+      "topic": "2022 injury-source reconciliation",
+      "detail": "Person-table nonfatal injuries minus crash-table pedestrian injuries: 0. Differences require review; counts may be revised."
+    },
+    {
+      "topic": "2022 geographic missingness",
+      "detail": "35112 crashes missing ZIP; 10807 missing usable coordinates."
+    },
+    {
+      "topic": "2023 injury-source reconciliation",
+      "detail": "Person-table nonfatal injuries minus crash-table pedestrian injuries: 0. Differences require review; counts may be revised."
+    },
+    {
+      "topic": "2023 geographic missingness",
+      "detail": "30889 crashes missing ZIP; 7591 missing usable coordinates."
+    },
+    {
+      "topic": "2024 injury-source reconciliation",
+      "detail": "Person-table nonfatal injuries minus crash-table pedestrian injuries: 0. Differences require review; counts may be revised."
+    },
+    {
+      "topic": "2024 geographic missingness",
+      "detail": "26100 crashes missing ZIP; 7619 missing usable coordinates."
+    },
+    {
+      "topic": "2025 injury-source reconciliation",
+      "detail": "Person-table nonfatal injuries minus crash-table pedestrian injuries: 0. Differences require review; counts may be revised."
+    },
+    {
+      "topic": "2025 geographic missingness",
+      "detail": "16916 crashes missing ZIP; 2641 missing usable coordinates."
+    },
+    {
+      "topic": "2026 injury-source reconciliation",
+      "detail": "Person-table nonfatal injuries minus crash-table pedestrian injuries: 0. Differences require review; counts may be revised."
+    },
+    {
+      "topic": "2026 geographic missingness",
+      "detail": "20429 crashes missing ZIP; 2361 missing usable coordinates."
+    }
+  ],
+  "aggregate_sha256": "eccdebe386e33a84f5fbf6e5aa7754b6e0742f02820fc39805de525898e504ee",
+  "checks": [
+    {
+      "check": "Database integrity",
+      "passed": true,
+      "detail": "SQLite quick_check"
+    },
+    {
+      "check": "Catalog count matches manifest",
+      "passed": true,
+      "detail": "747 schools"
+    },
+    {
+      "check": "Metric invariants",
+      "passed": true,
+      "detail": "0 invalid aggregate rows"
+    },
+    {
+      "check": "Nested radius consistency",
+      "passed": true,
+      "detail": "0 contradictory 250 m / 500 m pairs"
+    },
+    {
+      "check": "School references",
+      "passed": true,
+      "detail": "0 orphaned school aggregates"
+    },
+    {
+      "check": "2022 ZIP reconciliation",
+      "passed": true,
+      "detail": "City 103888; ZIP total 68776; missing ZIP 35112"
+    },
+    {
+      "check": "2023 ZIP reconciliation",
+      "passed": true,
+      "detail": "City 96608; ZIP total 65719; missing ZIP 30889"
+    },
+    {
+      "check": "2024 ZIP reconciliation",
+      "passed": true,
+      "detail": "City 91317; ZIP total 65217; missing ZIP 26100"
+    },
+    {
+      "check": "2025 ZIP reconciliation",
+      "passed": true,
+      "detail": "City 85559; ZIP total 68643; missing ZIP 16916"
+    },
+    {
+      "check": "2026 ZIP reconciliation",
+      "passed": true,
+      "detail": "City 76928; ZIP total 56499; missing ZIP 20429"
+    },
+    {
+      "check": "Reporting-year reconciliation",
+      "passed": true,
+      "detail": "Citywide years match release manifest"
+    },
+    {
+      "check": "Published traffic reconciliation policy",
+      "passed": true,
+      "detail": "Only exactly reconciled periods are published; exclusions are declared."
+    },
+    {
+      "check": "All scope years are published",
+      "passed": true,
+      "detail": "No withheld period has aggregate rows."
+    },
+    {
+      "check": "Published city totals match source manifest",
+      "passed": true,
+      "detail": "City totals agree with the reconciled source manifest."
+    },
+    {
+      "check": "Scope counts within city totals",
+      "passed": true,
+      "detail": "0 inconsistent rows"
+    }
+  ],
+  "checks_passed": true,
+  "city": [
+    {
+      "scope": "city",
+      "entity": "NYC",
+      "year": 2022,
+      "radius": 0,
+      "crashes": 103888,
+      "ped_crashes": 9421,
+      "ped_injured": 8973,
+      "known_age": 8717,
+      "child_injured": 489,
+      "youth_injured": 1292,
+      "pedestrian_crash_share": 9.07,
+      "child_injury_share": 5.61,
+      "age_coverage": 97.15,
+      "age_sensitivity": {
+        "unknown_age": 256,
+        "minimum_pct": 5.45,
+        "maximum_pct": 8.3,
+        "meaning": "Bounds under extreme assignments of unknown ages; not a confidence interval or injury probability."
+      },
+      "complete_calendar_period": true,
+      "year_over_year_crash_change_pct": null
+    },
+    {
+      "scope": "city",
+      "entity": "NYC",
+      "year": 2023,
+      "radius": 0,
+      "crashes": 96608,
+      "ped_crashes": 9323,
+      "ped_injured": 9075,
+      "known_age": 8802,
+      "child_injured": 498,
+      "youth_injured": 1337,
+      "pedestrian_crash_share": 9.65,
+      "child_injury_share": 5.66,
+      "age_coverage": 96.99,
+      "age_sensitivity": {
+        "unknown_age": 273,
+        "minimum_pct": 5.49,
+        "maximum_pct": 8.5,
+        "meaning": "Bounds under extreme assignments of unknown ages; not a confidence interval or injury probability."
+      },
+      "complete_calendar_period": true,
+      "year_over_year_crash_change_pct": -7.01
+    },
+    {
+      "scope": "city",
+      "entity": "NYC",
+      "year": 2024,
+      "radius": 0,
+      "crashes": 91317,
+      "ped_crashes": 9893,
+      "ped_injured": 9616,
+      "known_age": 9251,
+      "child_injured": 454,
+      "youth_injured": 1306,
+      "pedestrian_crash_share": 10.83,
+      "child_injury_share": 4.91,
+      "age_coverage": 96.2,
+      "age_sensitivity": {
+        "unknown_age": 365,
+        "minimum_pct": 4.72,
+        "maximum_pct": 8.52,
+        "meaning": "Bounds under extreme assignments of unknown ages; not a confidence interval or injury probability."
+      },
+      "complete_calendar_period": true,
+      "year_over_year_crash_change_pct": -5.48
+    },
+    {
+      "scope": "city",
+      "entity": "NYC",
+      "year": 2025,
+      "radius": 0,
+      "crashes": 85559,
+      "ped_crashes": 9485,
+      "ped_injured": 9134,
+      "known_age": 8881,
+      "child_injured": 384,
+      "youth_injured": 1186,
+      "pedestrian_crash_share": 11.09,
+      "child_injury_share": 4.32,
+      "age_coverage": 97.23,
+      "age_sensitivity": {
+        "unknown_age": 253,
+        "minimum_pct": 4.2,
+        "maximum_pct": 6.97,
+        "meaning": "Bounds under extreme assignments of unknown ages; not a confidence interval or injury probability."
+      },
+      "complete_calendar_period": true,
+      "year_over_year_crash_change_pct": -6.31
+    },
+    {
+      "scope": "city",
+      "entity": "NYC",
+      "year": 2026,
+      "radius": 0,
+      "crashes": 76928,
+      "ped_crashes": 8527,
+      "ped_injured": 8251,
+      "known_age": 8059,
+      "child_injured": 370,
+      "youth_injured": 1065,
+      "pedestrian_crash_share": 11.08,
+      "child_injury_share": 4.59,
+      "age_coverage": 97.67,
+      "age_sensitivity": {
+        "unknown_age": 192,
+        "minimum_pct": 4.48,
+        "maximum_pct": 6.81,
+        "meaning": "Bounds under extreme assignments of unknown ages; not a confidence interval or injury probability."
+      },
+      "complete_calendar_period": false,
+      "year_over_year_crash_change_pct": null
+    }
+  ],
+  "radius_sensitivity": [
+    {
+      "year": 2022,
+      "schools_with_both_radii": 743,
+      "schools_with_nonzero_500m": 742,
+      "median_inner_share_pct": 23.59
+    },
+    {
+      "year": 2023,
+      "schools_with_both_radii": 743,
+      "schools_with_nonzero_500m": 743,
+      "median_inner_share_pct": 24.07
+    },
+    {
+      "year": 2024,
+      "schools_with_both_radii": 743,
+      "schools_with_nonzero_500m": 743,
+      "median_inner_share_pct": 24.06
+    },
+    {
+      "year": 2025,
+      "schools_with_both_radii": 743,
+      "schools_with_nonzero_500m": 743,
+      "median_inner_share_pct": 23.97
+    },
+    {
+      "year": 2026,
+      "schools_with_both_radii": 743,
+      "schools_with_nonzero_500m": 743,
+      "median_inner_share_pct": 23.66
+    }
+  ],
+  "limitations": [
+    "Observed reported events, not exposure-adjusted risk.",
+    "Unknown age bounds describe missingness, not sampling error.",
+    "School buffers overlap; never sum them to estimate citywide events.",
+    "Calendar period completion does not prove reporting completeness.",
+    "Demo data are synthetic; live data can be revised by publishers."
+  ],
+  "verification_gates": {
+    "internal_checks": true,
+    "live_required": true,
+    "yearly_source_manifests": true,
+    "catalog_size": true,
+    "all_boroughs": true,
+    "zip_coverage": true,
+    "coordinate_coverage": true,
+    "school_radius_coverage": true,
+    "injury_source_reconciliation": true
+  },
+  "verified_at": "2026-12-02T21:10:34+00:00",
+  "verification_passed": true
+}

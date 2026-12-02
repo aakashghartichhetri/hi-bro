@@ -1,0 +1,1430 @@
+HTTP smoke passed · live · 747 schools · 15 audit checks
+Sequential search latency: n=50, median=1.27 ms, p95=1.67 ms (local run only; not a production SLA).
+Concurrent search passed: 100 requests, 8 workers, 0.13s total, median=10.04 ms, p95=14.77 ms (local run only).
+{
+  "release_id": "live-2026-12-02T21:02:27+00:00-edu-2026-12-02T21:03:31+00:00-edu-2026-12-02T21:03:41+00:00-edu-2026-12-02T21:03:54+00:00-class-2026-12-02T21:09:19+00:00",
+  "mode": "live",
+  "publisher_checked": false,
+  "checks": [
+    {
+      "check": "mode",
+      "passed": true
+    },
+    {
+      "check": "aggregate audit",
+      "passed": true
+    },
+    {
+      "check": "catalog count",
+      "passed": true,
+      "schools": 747
+    },
+    {
+      "check": "every ZIP filter and aggregate export",
+      "passed": true,
+      "zips": 231,
+      "school_zips": 165,
+      "mismatches": []
+    },
+    {
+      "check": "empty ZIP not fabricated",
+      "passed": true,
+      "zip": "00000"
+    },
+    {
+      "check": "invalid ZIP abcde",
+      "passed": true
+    },
+    {
+      "check": "invalid ZIP 1234",
+      "passed": true
+    },
+    {
+      "check": "invalid ZIP １２３４５",
+      "passed": true
+    },
+    {
+      "check": "published school ZIP 01M015",
+      "passed": true,
+      "expected": "10009",
+      "actual": "10009",
+      "source": "https://www.myschools.nyc/en/schools/kindergarten/01M015/"
+    },
+    {
+      "check": "published school ZIP 03M163",
+      "passed": true,
+      "expected": "10025",
+      "actual": "10025",
+      "source": "https://www.myschools.nyc/en/schools/kindergarten/03M163/"
+    },
+    {
+      "check": "published school ZIP 02M001",
+      "passed": true,
+      "expected": "10038",
+      "actual": "10038",
+      "source": "https://www.myschools.nyc/en/schools/kindergarten/02M001/"
+    },
+    {
+      "check": "published school ZIP 10X226",
+      "passed": true,
+      "expected": "10453",
+      "actual": "10453",
+      "source": "https://www.myschools.nyc/en/schools/kindergarten/10X226/"
+    },
+    {
+      "check": "published school ZIP 07X001",
+      "passed": true,
+      "expected": "10451",
+      "actual": "10451",
+      "source": "https://www.myschools.nyc/en/schools/kindergarten/07X001/"
+    },
+    {
+      "check": "published school ZIP 15K029",
+      "passed": true,
+      "expected": "11201",
+      "actual": "11201",
+      "source": "https://www.myschools.nyc/en/schools/kindergarten/15K029/"
+    },
+    {
+      "check": "published school ZIP 17K092",
+      "passed": true,
+      "expected": "11226",
+      "actual": "11226",
+      "source": "https://www.myschools.nyc/en/schools/kindergarten/17K092/"
+    },
+    {
+      "check": "published school ZIP 24Q007",
+      "passed": true,
+      "expected": "11373",
+      "actual": "11373",
+      "source": "https://www.myschools.nyc/en/schools/kindergarten/?dbn=24Q007"
+    },
+    {
+      "check": "published school ZIP 26Q026",
+      "passed": true,
+      "expected": "11365",
+      "actual": "11365",
+      "source": "https://www.myschools.nyc/en/schools/kindergarten/26Q026/"
+    },
+    {
+      "check": "published school ZIP 30Q151",
+      "passed": true,
+      "expected": "11377",
+      "actual": "11377",
+      "source": "https://www.myschools.nyc/en/schools/kindergarten/30Q151/"
+    },
+    {
+      "check": "published school ZIP 31R016",
+      "passed": true,
+      "expected": "10301",
+      "actual": "10301",
+      "source": "https://www.myschools.nyc/en/schools/kindergarten/31R016/"
+    },
+    {
+      "check": "published school ZIP 31R005",
+      "passed": true,
+      "expected": "10312",
+      "actual": "10312",
+      "source": "https://www.myschools.nyc/en/schools/kindergarten/31R005/"
+    }
+  ],
+  "passed": true
+}
+{
+  "passed": true,
+  "mode": "live",
+  "release_id": "live-2026-12-02T21:02:27+00:00-edu-2026-12-02T21:03:31+00:00-edu-2026-12-02T21:03:41+00:00-edu-2026-12-02T21:03:54+00:00-class-2026-12-02T21:09:19+00:00",
+  "filters": {
+    "zip": "11374",
+    "grade": "5"
+  },
+  "checks": [
+    {
+      "requested": "name",
+      "effective": "name",
+      "ranked": 0,
+      "total": 4
+    },
+    {
+      "requested": "auto",
+      "effective": "core",
+      "ranked": 4,
+      "total": 4
+    },
+    {
+      "requested": "traffic",
+      "effective": "traffic",
+      "ranked": 4,
+      "total": 4
+    },
+    {
+      "requested": "balanced",
+      "effective": "balanced",
+      "ranked": 0,
+      "total": 4
+    },
+    {
+      "requested": "learning",
+      "effective": "learning",
+      "ranked": 4,
+      "total": 4
+    },
+    {
+      "requested": "climate",
+      "effective": "climate",
+      "ranked": 0,
+      "total": 4
+    },
+    {
+      "requested": "class_size",
+      "effective": "class_size",
+      "ranked": 4,
+      "total": 4
+    },
+    {
+      "requested": "core",
+      "effective": "core",
+      "ranked": 4,
+      "total": 4
+    },
+    {
+      "requested": "whole_child",
+      "effective": "whole_child",
+      "ranked": 0,
+      "total": 4
+    },
+    {
+      "requested": "attendance",
+      "effective": "attendance",
+      "ranked": 4,
+      "total": 4
+    },
+    {
+      "requested": "teacher_climate",
+      "effective": "teacher_climate",
+      "ranked": 0,
+      "total": 4
+    },
+    {
+      "requested": "family_match",
+      "effective": "core",
+      "ranked": 4,
+      "total": 4
+    },
+    {
+      "requested": "family_full",
+      "effective": "family_full",
+      "ranked": 0,
+      "total": 4
+    },
+    {
+      "requested": "family_essential",
+      "effective": "family_essential",
+      "ranked": 0,
+      "total": 4
+    },
+    {
+      "requested": "school_core",
+      "effective": "school_core",
+      "ranked": 0,
+      "total": 4
+    },
+    {
+      "requested": "school_evidence",
+      "effective": "school_evidence",
+      "ranked": 0,
+      "total": 4
+    },
+    {
+      "requested": "wellbeing",
+      "effective": "wellbeing",
+      "ranked": 0,
+      "total": 4
+    },
+    {
+      "requested": "family_trust",
+      "effective": "family_trust",
+      "ranked": 0,
+      "total": 4
+    },
+    {
+      "requested": "instruction",
+      "effective": "instruction",
+      "ranked": 0,
+      "total": 4
+    },
+    {
+      "requested": "growth",
+      "effective": "growth",
+      "ranked": 0,
+      "total": 4
+    },
+    {
+      "requested": "family_match",
+      "priorities": "100,0,0,0,0",
+      "effective": "core",
+      "ranked": 4,
+      "total": 4
+    },
+    {
+      "requested": "family_match",
+      "priorities": "0,0,100,0,0",
+      "effective": "core",
+      "ranked": 0,
+      "total": 4
+    },
+    {
+      "requested": "family_match",
+      "priorities": "35,20,20,15,10",
+      "effective": "core",
+      "ranked": 4,
+      "total": 4
+    }
+  ],
+  "auto_results": {
+    "ranking": {
+      "requested": "auto",
+      "mode": "core",
+      "label": "Four-indicator family match",
+      "ranked": 4,
+      "total": 4,
+      "comparable": 4,
+      "education_period": "2024\u20132025",
+      "traffic_years": [
+        2023,
+        2024,
+        2025
+      ],
+      "radius": 500,
+      "weights": {
+        "ela_proficiency": 25,
+        "math_proficiency": 25,
+        "attendance_rate": 25,
+        "traffic": 25
+      },
+      "fallback_reason": null,
+      "priorities": null,
+      "category_weights": {
+        "Learning": 50,
+        "Teaching & classes": 0,
+        "Safety & health": 0,
+        "Family & engagement": 25,
+        "Neighborhood": 25
+      },
+      "method": "cohort-midrank-v3",
+      "note": "Relative match within these search results, not an overall school grade, prediction, safety rating or admission guarantee. Reported collision counts are not adjusted for exposure. Scores change with filters and preference. Academic values describe reported schoolwide participants, not the grade searched or causal school effectiveness. Weight sensitivity is not statistical confidence."
+    },
+    "schools": [
+      {
+        "id": "28Q174",
+        "name": "P.S. 174 William Sidney Mount (28Q174)",
+        "zip": "11374",
+        "ranking": {
+          "mode": "core",
+          "rank": 1,
+          "score": 87.5,
+          "components": [
+            {
+              "key": "ela_proficiency",
+              "label": "ELA proficiency",
+              "unit": "%",
+              "value": 82.4,
+              "weight": 25,
+              "higher_is_preferred": true,
+              "percentile": 87.5,
+              "period": "2024\u20132025",
+              "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+              "notes": "SQR EMS schoolwide aggregate; publisher variable prof_pct_ela_all (Percentage of Students at Level 3 or 4, ELA); proportion converted to percent; reported school type: Elementary. Published denominator: 244."
+            },
+            {
+              "key": "math_proficiency",
+              "label": "Math proficiency",
+              "unit": "%",
+              "value": 82.7,
+              "weight": 25,
+              "higher_is_preferred": true,
+              "percentile": 87.5,
+              "period": "2024\u20132025",
+              "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+              "notes": "SQR EMS schoolwide aggregate; publisher variable prof_pct_mth_all (Percentage of Students at Level 3 or 4, Math); proportion converted to percent; reported school type: Elementary. Published denominator: 243."
+            },
+            {
+              "key": "attendance_rate",
+              "label": "Average student attendance",
+              "unit": "%",
+              "value": 94.7,
+              "weight": 25,
+              "higher_is_preferred": true,
+              "percentile": 87.5,
+              "period": "2024\u20132025",
+              "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+              "notes": "SQR EMS schoolwide aggregate; publisher variable attendance_k8_all (Average Student Attendance); proportion converted to percent; reported school type: Elementary. Published denominator: 564."
+            },
+            {
+              "key": "traffic",
+              "label": "Pedestrian-involved collisions within 500 m",
+              "unit": "reported collisions",
+              "value": 8,
+              "weight": 25,
+              "higher_is_preferred": false,
+              "percentile": 87.5,
+              "period": [
+                2023,
+                2024,
+                2025
+              ],
+              "source_url": "https://data.cityofnewyork.us/d/h9gi-nx95",
+              "notes": "Reported count, not adjusted for exposure."
+            }
+          ],
+          "traffic_context": {
+            "ped_crashes": 8,
+            "crashes": 98,
+            "child_injured": 1,
+            "years": [
+              2023,
+              2024,
+              2025
+            ],
+            "radius": 500
+          },
+          "weight_sensitivity": {
+            "best_rank": 1,
+            "worst_rank": 1,
+            "scenarios": 6
+          },
+          "reason": null
+        }
+      },
+      {
+        "id": "28Q139",
+        "name": "P.S. 139 Rego Park (28Q139)",
+        "zip": "11374",
+        "ranking": {
+          "mode": "core",
+          "rank": 2,
+          "score": 50.0,
+          "components": [
+            {
+              "key": "ela_proficiency",
+              "label": "ELA proficiency",
+              "unit": "%",
+              "value": 67.2,
+              "weight": 25,
+              "higher_is_preferred": true,
+              "percentile": 62.5,
+              "period": "2024\u20132025",
+              "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+              "notes": "SQR EMS schoolwide aggregate; publisher variable prof_pct_ela_all (Percentage of Students at Level 3 or 4, ELA); proportion converted to percent; reported school type: Elementary. Published denominator: 192."
+            },
+            {
+              "key": "math_proficiency",
+              "label": "Math proficiency",
+              "unit": "%",
+              "value": 72.4,
+              "weight": 25,
+              "higher_is_preferred": true,
+              "percentile": 37.5,
+              "period": "2024\u20132025",
+              "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+              "notes": "SQR EMS schoolwide aggregate; publisher variable prof_pct_mth_all (Percentage of Students at Level 3 or 4, Math); proportion converted to percent; reported school type: Elementary. Published denominator: 199."
+            },
+            {
+              "key": "attendance_rate",
+              "label": "Average student attendance",
+              "unit": "%",
+              "value": 92.4,
+              "weight": 25,
+              "higher_is_preferred": true,
+              "percentile": 62.5,
+              "period": "2024\u20132025",
+              "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+              "notes": "SQR EMS schoolwide aggregate; publisher variable attendance_k8_all (Average Student Attendance); proportion converted to percent; reported school type: Elementary. Published denominator: 614."
+            },
+            {
+              "key": "traffic",
+              "label": "Pedestrian-involved collisions within 500 m",
+              "unit": "reported collisions",
+              "value": 57,
+              "weight": 25,
+              "higher_is_preferred": false,
+              "percentile": 37.5,
+              "period": [
+                2023,
+                2024,
+                2025
+              ],
+              "source_url": "https://data.cityofnewyork.us/d/h9gi-nx95",
+              "notes": "Reported count, not adjusted for exposure."
+            }
+          ],
+          "traffic_context": {
+            "ped_crashes": 57,
+            "crashes": 303,
+            "child_injured": 2,
+            "years": [
+              2023,
+              2024,
+              2025
+            ],
+            "radius": 500
+          },
+          "weight_sensitivity": {
+            "best_rank": 2,
+            "worst_rank": 3,
+            "scenarios": 6
+          },
+          "reason": null
+        }
+      },
+      {
+        "id": "28Q175",
+        "name": "P.S. 175 The Lynn Gross Discovery School (28Q175)",
+        "zip": "11374",
+        "ranking": {
+          "mode": "core",
+          "rank": 2,
+          "score": 50.0,
+          "components": [
+            {
+              "key": "ela_proficiency",
+              "label": "ELA proficiency",
+              "unit": "%",
+              "value": 67.1,
+              "weight": 25,
+              "higher_is_preferred": true,
+              "percentile": 37.5,
+              "period": "2024\u20132025",
+              "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+              "notes": "SQR EMS schoolwide aggregate; publisher variable prof_pct_ela_all (Percentage of Students at Level 3 or 4, ELA); proportion converted to percent; reported school type: Elementary. Published denominator: 252."
+            },
+            {
+              "key": "math_proficiency",
+              "label": "Math proficiency",
+              "unit": "%",
+              "value": 76.5,
+              "weight": 25,
+              "higher_is_preferred": true,
+              "percentile": 62.5,
+              "period": "2024\u20132025",
+              "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+              "notes": "SQR EMS schoolwide aggregate; publisher variable prof_pct_mth_all (Percentage of Students at Level 3 or 4, Math); proportion converted to percent; reported school type: Elementary. Published denominator: 251."
+            },
+            {
+              "key": "attendance_rate",
+              "label": "Average student attendance",
+              "unit": "%",
+              "value": 91.8,
+              "weight": 25,
+              "higher_is_preferred": true,
+              "percentile": 37.5,
+              "period": "2024\u20132025",
+              "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+              "notes": "SQR EMS schoolwide aggregate; publisher variable attendance_k8_all (Average Student Attendance); proportion converted to percent; reported school type: Elementary. Published denominator: 680."
+            },
+            {
+              "key": "traffic",
+              "label": "Pedestrian-involved collisions within 500 m",
+              "unit": "reported collisions",
+              "value": 47,
+              "weight": 25,
+              "higher_is_preferred": false,
+              "percentile": 62.5,
+              "period": [
+                2023,
+                2024,
+                2025
+              ],
+              "source_url": "https://data.cityofnewyork.us/d/h9gi-nx95",
+              "notes": "Reported count, not adjusted for exposure."
+            }
+          ],
+          "traffic_context": {
+            "ped_crashes": 47,
+            "crashes": 276,
+            "child_injured": 3,
+            "years": [
+              2023,
+              2024,
+              2025
+            ],
+            "radius": 500
+          },
+          "weight_sensitivity": {
+            "best_rank": 2,
+            "worst_rank": 3,
+            "scenarios": 6
+          },
+          "reason": null
+        }
+      },
+      {
+        "id": "28Q206",
+        "name": "P.S. 206 The Horace Harding School (28Q206)",
+        "zip": "11374",
+        "ranking": {
+          "mode": "core",
+          "rank": 4,
+          "score": 12.5,
+          "components": [
+            {
+              "key": "ela_proficiency",
+              "label": "ELA proficiency",
+              "unit": "%",
+              "value": 52.5,
+              "weight": 25,
+              "higher_is_preferred": true,
+              "percentile": 12.5,
+              "period": "2024\u20132025",
+              "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+              "notes": "SQR EMS schoolwide aggregate; publisher variable prof_pct_ela_all (Percentage of Students at Level 3 or 4, ELA); proportion converted to percent; reported school type: Elementary. Published denominator: 200."
+            },
+            {
+              "key": "math_proficiency",
+              "label": "Math proficiency",
+              "unit": "%",
+              "value": 60.2,
+              "weight": 25,
+              "higher_is_preferred": true,
+              "percentile": 12.5,
+              "period": "2024\u20132025",
+              "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+              "notes": "SQR EMS schoolwide aggregate; publisher variable prof_pct_mth_all (Percentage of Students at Level 3 or 4, Math); proportion converted to percent; reported school type: Elementary. Published denominator: 206."
+            },
+            {
+              "key": "attendance_rate",
+              "label": "Average student attendance",
+              "unit": "%",
+              "value": 91.6,
+              "weight": 25,
+              "higher_is_preferred": true,
+              "percentile": 12.5,
+              "period": "2024\u20132025",
+              "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+              "notes": "SQR EMS schoolwide aggregate; publisher variable attendance_k8_all (Average Student Attendance); proportion converted to percent; reported school type: Elementary. Published denominator: 574."
+            },
+            {
+              "key": "traffic",
+              "label": "Pedestrian-involved collisions within 500 m",
+              "unit": "reported collisions",
+              "value": 78,
+              "weight": 25,
+              "higher_is_preferred": false,
+              "percentile": 12.5,
+              "period": [
+                2023,
+                2024,
+                2025
+              ],
+              "source_url": "https://data.cityofnewyork.us/d/h9gi-nx95",
+              "notes": "Reported count, not adjusted for exposure."
+            }
+          ],
+          "traffic_context": {
+            "ped_crashes": 78,
+            "crashes": 581,
+            "child_injured": 4,
+            "years": [
+              2023,
+              2024,
+              2025
+            ],
+            "radius": 500
+          },
+          "weight_sensitivity": {
+            "best_rank": 4,
+            "worst_rank": 4,
+            "scenarios": 6
+          },
+          "reason": null
+        }
+      }
+    ]
+  }
+}
+{
+  "passed": true,
+  "mode": "live",
+  "release_id": "live-2026-12-02T21:02:27+00:00-edu-2026-12-02T21:03:31+00:00-edu-2026-12-02T21:03:41+00:00-edu-2026-12-02T21:03:54+00:00-class-2026-12-02T21:09:19+00:00",
+  "period": "2024\u20132025",
+  "schools": 747,
+  "four_indicator_complete": 723,
+  "coverage_pct": 96.79,
+  "zip": "11374",
+  "zip_comparable": 4,
+  "family_model_coverage": {
+    "family_full": 0,
+    "family_essential": 0,
+    "school_core": 0
+  },
+  "regression_available": false,
+  "publisher": null,
+  "limitation": "Checks release consistency, coverage and optionally SQR publisher values. Reviewed non-SQR and class-size metrics require separate review."
+}
+{
+  "passed": true,
+  "mode": "live",
+  "release_id": "live-2026-12-02T21:02:27+00:00-edu-2026-12-02T21:03:31+00:00-edu-2026-12-02T21:03:41+00:00-edu-2026-12-02T21:03:54+00:00-class-2026-12-02T21:09:19+00:00",
+  "zip": "11374",
+  "schools": [
+    "28Q139",
+    "28Q174",
+    "28Q175",
+    "28Q206"
+  ],
+  "comparison_mode": "core",
+  "scored": 4,
+  "historical_pairs": 2,
+  "panel_available": false,
+  "checks": [
+    {
+      "name": "passport coverage and reproducible payload hashes; school history periods",
+      "passed": true
+    },
+    {
+      "name": "independent raw-value Pareto comparison",
+      "passed": true
+    },
+    {
+      "name": "family report CSV reflects actual applied indicators and weights",
+      "passed": true
+    },
+    {
+      "name": "map evidence counts and citywide numeric scale",
+      "passed": true
+    },
+    {
+      "name": "longitudinal and panel consistency; unchanged release",
+      "passed": true
+    }
+  ],
+  "limitation": "Internal consistency and independent recalculation; does not independently authenticate every optional reviewed source or imply live data completeness."
+}
+{
+  "passed": true,
+  "release_id": "live-2026-12-02T21:02:27+00:00-edu-2026-12-02T21:03:31+00:00-edu-2026-12-02T21:03:41+00:00-edu-2026-12-02T21:03:54+00:00-class-2026-12-02T21:09:19+00:00",
+  "scope": "bundled_live_snapshot",
+  "publisher_checked": false,
+  "native_browser_requested": false,
+  "checks": [
+    {
+      "name": "http",
+      "passed": true
+    },
+    {
+      "name": "zip",
+      "passed": true
+    },
+    {
+      "name": "ranking",
+      "passed": true
+    },
+    {
+      "name": "education",
+      "passed": true
+    },
+    {
+      "name": "decision",
+      "passed": true
+    }
+  ],
+  "zip": {
+    "release_id": "live-2026-12-02T21:02:27+00:00-edu-2026-12-02T21:03:31+00:00-edu-2026-12-02T21:03:41+00:00-edu-2026-12-02T21:03:54+00:00-class-2026-12-02T21:09:19+00:00",
+    "mode": "live",
+    "publisher_checked": false,
+    "checks": [
+      {
+        "check": "mode",
+        "passed": true
+      },
+      {
+        "check": "aggregate audit",
+        "passed": true
+      },
+      {
+        "check": "catalog count",
+        "passed": true,
+        "schools": 747
+      },
+      {
+        "check": "every ZIP filter and aggregate export",
+        "passed": true,
+        "zips": 231,
+        "school_zips": 165,
+        "mismatches": []
+      },
+      {
+        "check": "empty ZIP not fabricated",
+        "passed": true,
+        "zip": "00000"
+      },
+      {
+        "check": "invalid ZIP abcde",
+        "passed": true
+      },
+      {
+        "check": "invalid ZIP 1234",
+        "passed": true
+      },
+      {
+        "check": "invalid ZIP \uff11\uff12\uff13\uff14\uff15",
+        "passed": true
+      },
+      {
+        "check": "published school ZIP 01M015",
+        "passed": true,
+        "expected": "10009",
+        "actual": "10009",
+        "source": "https://www.myschools.nyc/en/schools/kindergarten/01M015/"
+      },
+      {
+        "check": "published school ZIP 03M163",
+        "passed": true,
+        "expected": "10025",
+        "actual": "10025",
+        "source": "https://www.myschools.nyc/en/schools/kindergarten/03M163/"
+      },
+      {
+        "check": "published school ZIP 02M001",
+        "passed": true,
+        "expected": "10038",
+        "actual": "10038",
+        "source": "https://www.myschools.nyc/en/schools/kindergarten/02M001/"
+      },
+      {
+        "check": "published school ZIP 10X226",
+        "passed": true,
+        "expected": "10453",
+        "actual": "10453",
+        "source": "https://www.myschools.nyc/en/schools/kindergarten/10X226/"
+      },
+      {
+        "check": "published school ZIP 07X001",
+        "passed": true,
+        "expected": "10451",
+        "actual": "10451",
+        "source": "https://www.myschools.nyc/en/schools/kindergarten/07X001/"
+      },
+      {
+        "check": "published school ZIP 15K029",
+        "passed": true,
+        "expected": "11201",
+        "actual": "11201",
+        "source": "https://www.myschools.nyc/en/schools/kindergarten/15K029/"
+      },
+      {
+        "check": "published school ZIP 17K092",
+        "passed": true,
+        "expected": "11226",
+        "actual": "11226",
+        "source": "https://www.myschools.nyc/en/schools/kindergarten/17K092/"
+      },
+      {
+        "check": "published school ZIP 24Q007",
+        "passed": true,
+        "expected": "11373",
+        "actual": "11373",
+        "source": "https://www.myschools.nyc/en/schools/kindergarten/?dbn=24Q007"
+      },
+      {
+        "check": "published school ZIP 26Q026",
+        "passed": true,
+        "expected": "11365",
+        "actual": "11365",
+        "source": "https://www.myschools.nyc/en/schools/kindergarten/26Q026/"
+      },
+      {
+        "check": "published school ZIP 30Q151",
+        "passed": true,
+        "expected": "11377",
+        "actual": "11377",
+        "source": "https://www.myschools.nyc/en/schools/kindergarten/30Q151/"
+      },
+      {
+        "check": "published school ZIP 31R016",
+        "passed": true,
+        "expected": "10301",
+        "actual": "10301",
+        "source": "https://www.myschools.nyc/en/schools/kindergarten/31R016/"
+      },
+      {
+        "check": "published school ZIP 31R005",
+        "passed": true,
+        "expected": "10312",
+        "actual": "10312",
+        "source": "https://www.myschools.nyc/en/schools/kindergarten/31R005/"
+      }
+    ],
+    "passed": true
+  },
+  "rank": {
+    "passed": true,
+    "mode": "live",
+    "release_id": "live-2026-12-02T21:02:27+00:00-edu-2026-12-02T21:03:31+00:00-edu-2026-12-02T21:03:41+00:00-edu-2026-12-02T21:03:54+00:00-class-2026-12-02T21:09:19+00:00",
+    "filters": {
+      "zip": "11374",
+      "grade": "5"
+    },
+    "checks": [
+      {
+        "requested": "name",
+        "effective": "name",
+        "ranked": 0,
+        "total": 4
+      },
+      {
+        "requested": "auto",
+        "effective": "core",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "requested": "traffic",
+        "effective": "traffic",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "requested": "balanced",
+        "effective": "balanced",
+        "ranked": 0,
+        "total": 4
+      },
+      {
+        "requested": "learning",
+        "effective": "learning",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "requested": "climate",
+        "effective": "climate",
+        "ranked": 0,
+        "total": 4
+      },
+      {
+        "requested": "class_size",
+        "effective": "class_size",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "requested": "core",
+        "effective": "core",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "requested": "whole_child",
+        "effective": "whole_child",
+        "ranked": 0,
+        "total": 4
+      },
+      {
+        "requested": "attendance",
+        "effective": "attendance",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "requested": "teacher_climate",
+        "effective": "teacher_climate",
+        "ranked": 0,
+        "total": 4
+      },
+      {
+        "requested": "family_match",
+        "effective": "core",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "requested": "family_full",
+        "effective": "family_full",
+        "ranked": 0,
+        "total": 4
+      },
+      {
+        "requested": "family_essential",
+        "effective": "family_essential",
+        "ranked": 0,
+        "total": 4
+      },
+      {
+        "requested": "school_core",
+        "effective": "school_core",
+        "ranked": 0,
+        "total": 4
+      },
+      {
+        "requested": "school_evidence",
+        "effective": "school_evidence",
+        "ranked": 0,
+        "total": 4
+      },
+      {
+        "requested": "wellbeing",
+        "effective": "wellbeing",
+        "ranked": 0,
+        "total": 4
+      },
+      {
+        "requested": "family_trust",
+        "effective": "family_trust",
+        "ranked": 0,
+        "total": 4
+      },
+      {
+        "requested": "instruction",
+        "effective": "instruction",
+        "ranked": 0,
+        "total": 4
+      },
+      {
+        "requested": "growth",
+        "effective": "growth",
+        "ranked": 0,
+        "total": 4
+      },
+      {
+        "requested": "family_match",
+        "priorities": "100,0,0,0,0",
+        "effective": "core",
+        "ranked": 4,
+        "total": 4
+      },
+      {
+        "requested": "family_match",
+        "priorities": "0,0,100,0,0",
+        "effective": "core",
+        "ranked": 0,
+        "total": 4
+      },
+      {
+        "requested": "family_match",
+        "priorities": "35,20,20,15,10",
+        "effective": "core",
+        "ranked": 4,
+        "total": 4
+      }
+    ],
+    "auto_results": {
+      "ranking": {
+        "requested": "auto",
+        "mode": "core",
+        "label": "Four-indicator family match",
+        "ranked": 4,
+        "total": 4,
+        "comparable": 4,
+        "education_period": "2024\u20132025",
+        "traffic_years": [
+          2023,
+          2024,
+          2025
+        ],
+        "radius": 500,
+        "weights": {
+          "ela_proficiency": 25,
+          "math_proficiency": 25,
+          "attendance_rate": 25,
+          "traffic": 25
+        },
+        "fallback_reason": null,
+        "priorities": null,
+        "category_weights": {
+          "Learning": 50,
+          "Teaching & classes": 0,
+          "Safety & health": 0,
+          "Family & engagement": 25,
+          "Neighborhood": 25
+        },
+        "method": "cohort-midrank-v3",
+        "note": "Relative match within these search results, not an overall school grade, prediction, safety rating or admission guarantee. Reported collision counts are not adjusted for exposure. Scores change with filters and preference. Academic values describe reported schoolwide participants, not the grade searched or causal school effectiveness. Weight sensitivity is not statistical confidence."
+      },
+      "schools": [
+        {
+          "id": "28Q174",
+          "name": "P.S. 174 William Sidney Mount (28Q174)",
+          "zip": "11374",
+          "ranking": {
+            "mode": "core",
+            "rank": 1,
+            "score": 87.5,
+            "components": [
+              {
+                "key": "ela_proficiency",
+                "label": "ELA proficiency",
+                "unit": "%",
+                "value": 82.4,
+                "weight": 25,
+                "higher_is_preferred": true,
+                "percentile": 87.5,
+                "period": "2024\u20132025",
+                "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+                "notes": "SQR EMS schoolwide aggregate; publisher variable prof_pct_ela_all (Percentage of Students at Level 3 or 4, ELA); proportion converted to percent; reported school type: Elementary. Published denominator: 244."
+              },
+              {
+                "key": "math_proficiency",
+                "label": "Math proficiency",
+                "unit": "%",
+                "value": 82.7,
+                "weight": 25,
+                "higher_is_preferred": true,
+                "percentile": 87.5,
+                "period": "2024\u20132025",
+                "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+                "notes": "SQR EMS schoolwide aggregate; publisher variable prof_pct_mth_all (Percentage of Students at Level 3 or 4, Math); proportion converted to percent; reported school type: Elementary. Published denominator: 243."
+              },
+              {
+                "key": "attendance_rate",
+                "label": "Average student attendance",
+                "unit": "%",
+                "value": 94.7,
+                "weight": 25,
+                "higher_is_preferred": true,
+                "percentile": 87.5,
+                "period": "2024\u20132025",
+                "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+                "notes": "SQR EMS schoolwide aggregate; publisher variable attendance_k8_all (Average Student Attendance); proportion converted to percent; reported school type: Elementary. Published denominator: 564."
+              },
+              {
+                "key": "traffic",
+                "label": "Pedestrian-involved collisions within 500 m",
+                "unit": "reported collisions",
+                "value": 8,
+                "weight": 25,
+                "higher_is_preferred": false,
+                "percentile": 87.5,
+                "period": [
+                  2023,
+                  2024,
+                  2025
+                ],
+                "source_url": "https://data.cityofnewyork.us/d/h9gi-nx95",
+                "notes": "Reported count, not adjusted for exposure."
+              }
+            ],
+            "traffic_context": {
+              "ped_crashes": 8,
+              "crashes": 98,
+              "child_injured": 1,
+              "years": [
+                2023,
+                2024,
+                2025
+              ],
+              "radius": 500
+            },
+            "weight_sensitivity": {
+              "best_rank": 1,
+              "worst_rank": 1,
+              "scenarios": 6
+            },
+            "reason": null
+          }
+        },
+        {
+          "id": "28Q139",
+          "name": "P.S. 139 Rego Park (28Q139)",
+          "zip": "11374",
+          "ranking": {
+            "mode": "core",
+            "rank": 2,
+            "score": 50.0,
+            "components": [
+              {
+                "key": "ela_proficiency",
+                "label": "ELA proficiency",
+                "unit": "%",
+                "value": 67.2,
+                "weight": 25,
+                "higher_is_preferred": true,
+                "percentile": 62.5,
+                "period": "2024\u20132025",
+                "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+                "notes": "SQR EMS schoolwide aggregate; publisher variable prof_pct_ela_all (Percentage of Students at Level 3 or 4, ELA); proportion converted to percent; reported school type: Elementary. Published denominator: 192."
+              },
+              {
+                "key": "math_proficiency",
+                "label": "Math proficiency",
+                "unit": "%",
+                "value": 72.4,
+                "weight": 25,
+                "higher_is_preferred": true,
+                "percentile": 37.5,
+                "period": "2024\u20132025",
+                "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+                "notes": "SQR EMS schoolwide aggregate; publisher variable prof_pct_mth_all (Percentage of Students at Level 3 or 4, Math); proportion converted to percent; reported school type: Elementary. Published denominator: 199."
+              },
+              {
+                "key": "attendance_rate",
+                "label": "Average student attendance",
+                "unit": "%",
+                "value": 92.4,
+                "weight": 25,
+                "higher_is_preferred": true,
+                "percentile": 62.5,
+                "period": "2024\u20132025",
+                "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+                "notes": "SQR EMS schoolwide aggregate; publisher variable attendance_k8_all (Average Student Attendance); proportion converted to percent; reported school type: Elementary. Published denominator: 614."
+              },
+              {
+                "key": "traffic",
+                "label": "Pedestrian-involved collisions within 500 m",
+                "unit": "reported collisions",
+                "value": 57,
+                "weight": 25,
+                "higher_is_preferred": false,
+                "percentile": 37.5,
+                "period": [
+                  2023,
+                  2024,
+                  2025
+                ],
+                "source_url": "https://data.cityofnewyork.us/d/h9gi-nx95",
+                "notes": "Reported count, not adjusted for exposure."
+              }
+            ],
+            "traffic_context": {
+              "ped_crashes": 57,
+              "crashes": 303,
+              "child_injured": 2,
+              "years": [
+                2023,
+                2024,
+                2025
+              ],
+              "radius": 500
+            },
+            "weight_sensitivity": {
+              "best_rank": 2,
+              "worst_rank": 3,
+              "scenarios": 6
+            },
+            "reason": null
+          }
+        },
+        {
+          "id": "28Q175",
+          "name": "P.S. 175 The Lynn Gross Discovery School (28Q175)",
+          "zip": "11374",
+          "ranking": {
+            "mode": "core",
+            "rank": 2,
+            "score": 50.0,
+            "components": [
+              {
+                "key": "ela_proficiency",
+                "label": "ELA proficiency",
+                "unit": "%",
+                "value": 67.1,
+                "weight": 25,
+                "higher_is_preferred": true,
+                "percentile": 37.5,
+                "period": "2024\u20132025",
+                "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+                "notes": "SQR EMS schoolwide aggregate; publisher variable prof_pct_ela_all (Percentage of Students at Level 3 or 4, ELA); proportion converted to percent; reported school type: Elementary. Published denominator: 252."
+              },
+              {
+                "key": "math_proficiency",
+                "label": "Math proficiency",
+                "unit": "%",
+                "value": 76.5,
+                "weight": 25,
+                "higher_is_preferred": true,
+                "percentile": 62.5,
+                "period": "2024\u20132025",
+                "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+                "notes": "SQR EMS schoolwide aggregate; publisher variable prof_pct_mth_all (Percentage of Students at Level 3 or 4, Math); proportion converted to percent; reported school type: Elementary. Published denominator: 251."
+              },
+              {
+                "key": "attendance_rate",
+                "label": "Average student attendance",
+                "unit": "%",
+                "value": 91.8,
+                "weight": 25,
+                "higher_is_preferred": true,
+                "percentile": 37.5,
+                "period": "2024\u20132025",
+                "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+                "notes": "SQR EMS schoolwide aggregate; publisher variable attendance_k8_all (Average Student Attendance); proportion converted to percent; reported school type: Elementary. Published denominator: 680."
+              },
+              {
+                "key": "traffic",
+                "label": "Pedestrian-involved collisions within 500 m",
+                "unit": "reported collisions",
+                "value": 47,
+                "weight": 25,
+                "higher_is_preferred": false,
+                "percentile": 62.5,
+                "period": [
+                  2023,
+                  2024,
+                  2025
+                ],
+                "source_url": "https://data.cityofnewyork.us/d/h9gi-nx95",
+                "notes": "Reported count, not adjusted for exposure."
+              }
+            ],
+            "traffic_context": {
+              "ped_crashes": 47,
+              "crashes": 276,
+              "child_injured": 3,
+              "years": [
+                2023,
+                2024,
+                2025
+              ],
+              "radius": 500
+            },
+            "weight_sensitivity": {
+              "best_rank": 2,
+              "worst_rank": 3,
+              "scenarios": 6
+            },
+            "reason": null
+          }
+        },
+        {
+          "id": "28Q206",
+          "name": "P.S. 206 The Horace Harding School (28Q206)",
+          "zip": "11374",
+          "ranking": {
+            "mode": "core",
+            "rank": 4,
+            "score": 12.5,
+            "components": [
+              {
+                "key": "ela_proficiency",
+                "label": "ELA proficiency",
+                "unit": "%",
+                "value": 52.5,
+                "weight": 25,
+                "higher_is_preferred": true,
+                "percentile": 12.5,
+                "period": "2024\u20132025",
+                "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+                "notes": "SQR EMS schoolwide aggregate; publisher variable prof_pct_ela_all (Percentage of Students at Level 3 or 4, ELA); proportion converted to percent; reported school type: Elementary. Published denominator: 200."
+              },
+              {
+                "key": "math_proficiency",
+                "label": "Math proficiency",
+                "unit": "%",
+                "value": 60.2,
+                "weight": 25,
+                "higher_is_preferred": true,
+                "percentile": 12.5,
+                "period": "2024\u20132025",
+                "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+                "notes": "SQR EMS schoolwide aggregate; publisher variable prof_pct_mth_all (Percentage of Students at Level 3 or 4, Math); proportion converted to percent; reported school type: Elementary. Published denominator: 206."
+              },
+              {
+                "key": "attendance_rate",
+                "label": "Average student attendance",
+                "unit": "%",
+                "value": 91.6,
+                "weight": 25,
+                "higher_is_preferred": true,
+                "percentile": 12.5,
+                "period": "2024\u20132025",
+                "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+                "notes": "SQR EMS schoolwide aggregate; publisher variable attendance_k8_all (Average Student Attendance); proportion converted to percent; reported school type: Elementary. Published denominator: 574."
+              },
+              {
+                "key": "traffic",
+                "label": "Pedestrian-involved collisions within 500 m",
+                "unit": "reported collisions",
+                "value": 78,
+                "weight": 25,
+                "higher_is_preferred": false,
+                "percentile": 12.5,
+                "period": [
+                  2023,
+                  2024,
+                  2025
+                ],
+                "source_url": "https://data.cityofnewyork.us/d/h9gi-nx95",
+                "notes": "Reported count, not adjusted for exposure."
+              }
+            ],
+            "traffic_context": {
+              "ped_crashes": 78,
+              "crashes": 581,
+              "child_injured": 4,
+              "years": [
+                2023,
+                2024,
+                2025
+              ],
+              "radius": 500
+            },
+            "weight_sensitivity": {
+              "best_rank": 4,
+              "worst_rank": 4,
+              "scenarios": 6
+            },
+            "reason": null
+          }
+        }
+      ]
+    }
+  },
+  "edu": {
+    "passed": true,
+    "mode": "live",
+    "release_id": "live-2026-12-02T21:02:27+00:00-edu-2026-12-02T21:03:31+00:00-edu-2026-12-02T21:03:41+00:00-edu-2026-12-02T21:03:54+00:00-class-2026-12-02T21:09:19+00:00",
+    "period": "2024\u20132025",
+    "schools": 747,
+    "four_indicator_complete": 723,
+    "coverage_pct": 96.79,
+    "zip": "11374",
+    "zip_comparable": 4,
+    "family_model_coverage": {
+      "family_full": 0,
+      "family_essential": 0,
+      "school_core": 0
+    },
+    "regression_available": false,
+    "publisher": null,
+    "limitation": "Checks release consistency, coverage and optionally SQR publisher values. Reviewed non-SQR and class-size metrics require separate review."
+  },
+  "decision": {
+    "passed": true,
+    "mode": "live",
+    "release_id": "live-2026-12-02T21:02:27+00:00-edu-2026-12-02T21:03:31+00:00-edu-2026-12-02T21:03:41+00:00-edu-2026-12-02T21:03:54+00:00-class-2026-12-02T21:09:19+00:00",
+    "zip": "11374",
+    "schools": [
+      "28Q139",
+      "28Q174",
+      "28Q175",
+      "28Q206"
+    ],
+    "comparison_mode": "core",
+    "scored": 4,
+    "historical_pairs": 2,
+    "panel_available": false,
+    "checks": [
+      {
+        "name": "passport coverage and reproducible payload hashes; school history periods",
+        "passed": true
+      },
+      {
+        "name": "independent raw-value Pareto comparison",
+        "passed": true
+      },
+      {
+        "name": "family report CSV reflects actual applied indicators and weights",
+        "passed": true
+      },
+      {
+        "name": "map evidence counts and citywide numeric scale",
+        "passed": true
+      },
+      {
+        "name": "longitudinal and panel consistency; unchanged release",
+        "passed": true
+      }
+    ],
+    "limitation": "Internal consistency and independent recalculation; does not independently authenticate every optional reviewed source or imply live data completeness."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "source": "actual operator-uploaded postal snapshot (postal-only isolated test database, not live elementary roster)",
+  "dbns": 1901,
+  "distinct_zips": 174,
+  "sequential_zip_queries": 174,
+  "concurrent_zip_queries": 500,
+  "workers": 16,
+  "median_sequential_ms": 1.82,
+  "p95_sequential_ms": 2.66,
+  "median_concurrent_ms": 32.78,
+  "p95_concurrent_ms": 76.5,
+  "limitation": "Local HTTP ZIP searches only; no traffic, proximity, full browser or production load claim."
+}

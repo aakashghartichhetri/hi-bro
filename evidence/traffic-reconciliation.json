@@ -1,0 +1,126 @@
+{
+  "policy": "exact-injury-reconciliation-v1",
+  "state": "published",
+  "periods": [
+    {
+      "year": 2022,
+      "end_exclusive": "2023-01-01",
+      "state": "reconciled",
+      "attempts": [
+        {
+          "attempt": 1,
+          "year": 2022,
+          "end_exclusive": "2023-01-01",
+          "crashes": 103888,
+          "pedestrian_person_rows": 9882,
+          "unmatched_pedestrian_rows": 0,
+          "missing_zip_crashes": 35112,
+          "missing_coordinate_crashes": 10807,
+          "age_known": 8717,
+          "injured_pedestrians": 8973,
+          "crash_table_reported_pedestrian_injuries": 8973,
+          "crash_table_reported_pedestrian_fatalities": 135,
+          "person_minus_crash_injury_count": 0,
+          "crash_projection_sha256": "2a93fce05c9f245d9bcc58719846c31d8d6cef9579455dffbdc363c60732f927",
+          "pedestrian_projection_sha256": "721f61d8c5071f21ceff2800c7212aa045465f0915731fa7a40182d87d0cee63"
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "end_exclusive": "2024-01-01",
+      "state": "reconciled",
+      "attempts": [
+        {
+          "attempt": 1,
+          "year": 2023,
+          "end_exclusive": "2024-01-01",
+          "crashes": 96608,
+          "pedestrian_person_rows": 9828,
+          "unmatched_pedestrian_rows": 0,
+          "missing_zip_crashes": 30889,
+          "missing_coordinate_crashes": 7591,
+          "age_known": 8802,
+          "injured_pedestrians": 9075,
+          "crash_table_reported_pedestrian_injuries": 9075,
+          "crash_table_reported_pedestrian_fatalities": 107,
+          "person_minus_crash_injury_count": 0,
+          "crash_projection_sha256": "9a7b3887cb37c671fae329d080bbb5855a2e73626dc04ea8d6c7d73ac26c274a",
+          "pedestrian_projection_sha256": "ec303c6df89909e22d545da6e10aec0270637c4423db6436335a14449716aae0"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "end_exclusive": "2025-01-01",
+      "state": "reconciled",
+      "attempts": [
+        {
+          "attempt": 1,
+          "year": 2024,
+          "end_exclusive": "2025-01-01",
+          "crashes": 91317,
+          "pedestrian_person_rows": 10379,
+          "unmatched_pedestrian_rows": 0,
+          "missing_zip_crashes": 26100,
+          "missing_coordinate_crashes": 7619,
+          "age_known": 9251,
+          "injured_pedestrians": 9616,
+          "crash_table_reported_pedestrian_injuries": 9616,
+          "crash_table_reported_pedestrian_fatalities": 124,
+          "person_minus_crash_injury_count": 0,
+          "crash_projection_sha256": "a97c87395fcb7a06fb6e45037ecfa24ee17e89ae7a45b5702f1274625641030b",
+          "pedestrian_projection_sha256": "06b84bc477b7089bacfea9427b4092ed7a10092ff0a7958ad033595db4b80647"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "end_exclusive": "2026-01-01",
+      "state": "reconciled",
+      "attempts": [
+        {
+          "attempt": 1,
+          "year": 2025,
+          "end_exclusive": "2026-01-01",
+          "crashes": 85559,
+          "pedestrian_person_rows": 9935,
+          "unmatched_pedestrian_rows": 0,
+          "missing_zip_crashes": 16916,
+          "missing_coordinate_crashes": 2641,
+          "age_known": 8881,
+          "injured_pedestrians": 9134,
+          "crash_table_reported_pedestrian_injuries": 9134,
+          "crash_table_reported_pedestrian_fatalities": 119,
+          "person_minus_crash_injury_count": 0,
+          "crash_projection_sha256": "b6ba930d5f1513046a9214d2aef0ff98695af8ead87d108c33421335f605e0f7",
+          "pedestrian_projection_sha256": "abb1c77062e23e517bebdf7eea3896ea6640719c9bc208b312273dbc650e5df1"
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "end_exclusive": "2026-12-02",
+      "state": "reconciled",
+      "attempts": [
+        {
+          "attempt": 1,
+          "year": 2026,
+          "end_exclusive": "2026-12-02",
+          "crashes": 76928,
+          "pedestrian_person_rows": 8925,
+          "unmatched_pedestrian_rows": 0,
+          "missing_zip_crashes": 20429,
+          "missing_coordinate_crashes": 2361,
+          "age_known": 8059,
+          "injured_pedestrians": 8251,
+          "crash_table_reported_pedestrian_injuries": 8251,
+          "crash_table_reported_pedestrian_fatalities": 91,
+          "person_minus_crash_injury_count": 0,
+          "crash_projection_sha256": "895b7cdb8b9a62c7f7b1b2b716850c736369e90039214aaa8327d9c6095bf691",
+          "pedestrian_projection_sha256": "ac38f6a3135f84a6cc5cf79a7c0e4e30edbe761a8b55a3bf7f2087e80cf5a796"
+        }
+      ]
+    }
+  ]
+}

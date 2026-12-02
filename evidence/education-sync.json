@@ -1,0 +1,38 @@
+{
+  "source_url": "https://data.cityofnewyork.us/Education/School-Quality-Reports-Data/dnpx-dfnc",
+  "guide_url": "https://infohub.nyced.org/reports/students-and-schools/school-quality/school-quality-reports-and-resources/educator-guide-to-school-quality-guide",
+  "report_year": 2025,
+  "report_type": "EMS",
+  "selected": {
+    "attendance_rate": {
+      "code": "attendance_k8_all",
+      "label": "Average Student Attendance"
+    },
+    "ela_proficiency": {
+      "code": "prof_pct_ela_all",
+      "label": "Percentage of Students at Level 3 or 4, ELA"
+    },
+    "math_proficiency": {
+      "code": "prof_pct_mth_all",
+      "label": "Percentage of Students at Level 3 or 4, Math"
+    }
+  },
+  "ambiguous": {},
+  "retrieved_at": "2026-12-02T21:04:14+00:00",
+  "input": "publisher API",
+  "catalog_schools": 747,
+  "available": {
+    "attendance_rate": 727,
+    "ela_proficiency": 725,
+    "math_proficiency": 725
+  },
+  "unavailable_rows": {
+    "ela_proficiency": 2,
+    "math_proficiency": 2
+  },
+  "core_complete_schools": 725,
+  "core_coverage_pct": 97.05,
+  "source_sha256": "59cde05ef3a8bbd282e214bccdddad216b5e64cb7910ee57f3066515108dcdaf",
+  "state": "validated",
+  "records": 2181
+}

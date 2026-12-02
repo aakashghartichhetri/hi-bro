@@ -1,0 +1,481 @@
+INFO:ifms.refresh:Published demo release to /tmp/tmpwp27xw6u/release.sqlite
+Community issue explorer HTTP acceptance passed.
+HTTP smoke passed · demo · 8 schools · 10 audit checks
+Sequential search latency: n=50, median=1.48 ms, p95=2.25 ms (local run only; not a production SLA).
+Concurrent search passed: 100 requests, 8 workers, 0.13s total, median=10.21 ms, p95=16.63 ms (local run only).
+{
+  "release_id": "demo-v1",
+  "mode": "demo",
+  "publisher_checked": false,
+  "checks": [
+    {
+      "check": "mode",
+      "passed": true
+    },
+    {
+      "check": "aggregate audit",
+      "passed": true
+    },
+    {
+      "check": "catalog count",
+      "passed": true,
+      "schools": 8
+    },
+    {
+      "check": "every ZIP filter and aggregate export",
+      "passed": true,
+      "zips": 7,
+      "school_zips": 7,
+      "mismatches": []
+    },
+    {
+      "check": "empty ZIP not fabricated",
+      "passed": true,
+      "zip": "00000"
+    },
+    {
+      "check": "invalid ZIP abcde",
+      "passed": true
+    },
+    {
+      "check": "invalid ZIP 1234",
+      "passed": true
+    },
+    {
+      "check": "invalid ZIP １２３４５",
+      "passed": true
+    }
+  ],
+  "passed": true
+}
+{
+  "passed": true,
+  "mode": "demo",
+  "release_id": "demo-v1",
+  "filters": {
+    "zip": "10002",
+    "grade": "5"
+  },
+  "checks": [
+    {
+      "requested": "name",
+      "effective": "name",
+      "ranked": 0,
+      "total": 2
+    },
+    {
+      "requested": "auto",
+      "effective": "balanced",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "traffic",
+      "effective": "traffic",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "balanced",
+      "effective": "balanced",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "learning",
+      "effective": "learning",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "climate",
+      "effective": "climate",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "class_size",
+      "effective": "class_size",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "core",
+      "effective": "core",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "whole_child",
+      "effective": "whole_child",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "attendance",
+      "effective": "attendance",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "teacher_climate",
+      "effective": "teacher_climate",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "family_match",
+      "effective": "family_full",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "family_full",
+      "effective": "family_full",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "family_essential",
+      "effective": "family_essential",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "school_core",
+      "effective": "school_core",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "school_evidence",
+      "effective": "school_evidence",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "wellbeing",
+      "effective": "wellbeing",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "family_trust",
+      "effective": "family_trust",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "instruction",
+      "effective": "instruction",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "growth",
+      "effective": "growth",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "family_match",
+      "priorities": "100,0,0,0,0",
+      "effective": "family_full",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "family_match",
+      "priorities": "0,0,100,0,0",
+      "effective": "family_full",
+      "ranked": 2,
+      "total": 2
+    },
+    {
+      "requested": "family_match",
+      "priorities": "35,20,20,15,10",
+      "effective": "family_full",
+      "ranked": 2,
+      "total": 2
+    }
+  ],
+  "auto_results": {
+    "ranking": {
+      "requested": "auto",
+      "mode": "balanced",
+      "label": "Balanced evidence match",
+      "ranked": 2,
+      "total": 2,
+      "comparable": 2,
+      "education_period": "2024\u20132025",
+      "traffic_years": [
+        2023,
+        2024,
+        2025
+      ],
+      "radius": 500,
+      "weights": {
+        "ela_proficiency": 20,
+        "math_proficiency": 20,
+        "survey_safety": 25,
+        "class_size": 15,
+        "traffic": 20
+      },
+      "fallback_reason": null,
+      "priorities": null,
+      "category_weights": {
+        "Learning": 40,
+        "Teaching & classes": 15,
+        "Safety & health": 25,
+        "Family & engagement": 0,
+        "Neighborhood": 20
+      },
+      "method": "cohort-midrank-v3",
+      "note": "Relative match within these search results, not an overall school grade, prediction, safety rating or admission guarantee. Reported collision counts are not adjusted for exposure. Scores change with filters and preference. Academic values describe reported schoolwide participants, not the grade searched or causal school effectiveness. Weight sensitivity is not statistical confidence."
+    },
+    "schools": [
+      {
+        "id": "D001",
+        "name": "Harbor Learning School",
+        "zip": "10002",
+        "ranking": {
+          "mode": "balanced",
+          "rank": 1,
+          "score": 67.5,
+          "components": [
+            {
+              "key": "ela_proficiency",
+              "label": "ELA proficiency",
+              "unit": "%",
+              "value": 93.0,
+              "weight": 20,
+              "higher_is_preferred": true,
+              "percentile": 75.0,
+              "period": "2024\u20132025",
+              "source_url": "https://infohub.nyced.org/reports/admissions-and-enrollment/directory-data",
+              "notes": "Synthetic example only."
+            },
+            {
+              "key": "math_proficiency",
+              "label": "Math proficiency",
+              "unit": "%",
+              "value": 93.0,
+              "weight": 20,
+              "higher_is_preferred": true,
+              "percentile": 75.0,
+              "period": "2024\u20132025",
+              "source_url": "https://infohub.nyced.org/reports/admissions-and-enrollment/directory-data",
+              "notes": "Synthetic example only."
+            },
+            {
+              "key": "survey_safety",
+              "label": "Positive safety survey responses",
+              "unit": "%",
+              "value": 93.0,
+              "weight": 25,
+              "higher_is_preferred": true,
+              "percentile": 75.0,
+              "period": "2024\u20132025",
+              "source_url": "https://infohub.nyced.org/reports/admissions-and-enrollment/directory-data",
+              "notes": "Synthetic example only."
+            },
+            {
+              "key": "class_size",
+              "label": "Average class size",
+              "unit": "students per class",
+              "value": 21.7,
+              "weight": 15,
+              "higher_is_preferred": false,
+              "percentile": 25.0,
+              "period": "2024\u20132025",
+              "source_url": "https://infohub.nyced.org/reports/admissions-and-enrollment/directory-data",
+              "notes": "Synthetic example only."
+            },
+            {
+              "key": "traffic",
+              "label": "Pedestrian-involved collisions within 500 m",
+              "unit": "reported collisions",
+              "value": 39,
+              "weight": 20,
+              "higher_is_preferred": false,
+              "percentile": 75.0,
+              "period": [
+                2023,
+                2024,
+                2025
+              ],
+              "source_url": "https://data.cityofnewyork.us/d/h9gi-nx95",
+              "notes": "Reported count, not adjusted for exposure."
+            }
+          ],
+          "traffic_context": {
+            "ped_crashes": 39,
+            "crashes": 199,
+            "child_injured": 3,
+            "years": [
+              2023,
+              2024,
+              2025
+            ],
+            "radius": 500
+          },
+          "weight_sensitivity": {
+            "best_rank": 1,
+            "worst_rank": 1,
+            "scenarios": 7
+          },
+          "reason": null
+        }
+      },
+      {
+        "id": "D006",
+        "name": "Orchard Discovery School",
+        "zip": "10002",
+        "ranking": {
+          "mode": "balanced",
+          "rank": 2,
+          "score": 32.5,
+          "components": [
+            {
+              "key": "ela_proficiency",
+              "label": "ELA proficiency",
+              "unit": "%",
+              "value": 89.0,
+              "weight": 20,
+              "higher_is_preferred": true,
+              "percentile": 25.0,
+              "period": "2024\u20132025",
+              "source_url": "https://infohub.nyced.org/reports/admissions-and-enrollment/directory-data",
+              "notes": "Synthetic example only."
+            },
+            {
+              "key": "math_proficiency",
+              "label": "Math proficiency",
+              "unit": "%",
+              "value": 89.0,
+              "weight": 20,
+              "higher_is_preferred": true,
+              "percentile": 25.0,
+              "period": "2024\u20132025",
+              "source_url": "https://infohub.nyced.org/reports/admissions-and-enrollment/directory-data",
+              "notes": "Synthetic example only."
+            },
+            {
+              "key": "survey_safety",
+              "label": "Positive safety survey responses",
+              "unit": "%",
+              "value": 69.0,
+              "weight": 25,
+              "higher_is_preferred": true,
+              "percentile": 25.0,
+              "period": "2024\u20132025",
+              "source_url": "https://infohub.nyced.org/reports/admissions-and-enrollment/directory-data",
+              "notes": "Synthetic example only."
+            },
+            {
+              "key": "class_size",
+              "label": "Average class size",
+              "unit": "students per class",
+              "value": 19.0,
+              "weight": 15,
+              "higher_is_preferred": false,
+              "percentile": 75.0,
+              "period": "2024\u20132025",
+              "source_url": "https://infohub.nyced.org/reports/admissions-and-enrollment/directory-data",
+              "notes": "Synthetic example only."
+            },
+            {
+              "key": "traffic",
+              "label": "Pedestrian-involved collisions within 500 m",
+              "unit": "reported collisions",
+              "value": 41,
+              "weight": 20,
+              "higher_is_preferred": false,
+              "percentile": 25.0,
+              "period": [
+                2023,
+                2024,
+                2025
+              ],
+              "source_url": "https://data.cityofnewyork.us/d/h9gi-nx95",
+              "notes": "Reported count, not adjusted for exposure."
+            }
+          ],
+          "traffic_context": {
+            "ped_crashes": 41,
+            "crashes": 212,
+            "child_injured": 3,
+            "years": [
+              2023,
+              2024,
+              2025
+            ],
+            "radius": 500
+          },
+          "weight_sensitivity": {
+            "best_rank": 2,
+            "worst_rank": 2,
+            "scenarios": 7
+          },
+          "reason": null
+        }
+      }
+    ]
+  }
+}
+{
+  "passed": true,
+  "mode": "demo",
+  "release_id": "demo-v1",
+  "period": "2024\u20132025",
+  "schools": 8,
+  "four_indicator_complete": 8,
+  "coverage_pct": 100.0,
+  "zip": "10002",
+  "zip_comparable": 2,
+  "family_model_coverage": {
+    "family_full": 8,
+    "family_essential": 8,
+    "school_core": 8
+  },
+  "regression_available": false,
+  "publisher": null,
+  "limitation": "Checks release consistency, coverage and optionally SQR publisher values. Reviewed non-SQR and class-size metrics require separate review."
+}
+{
+  "passed": true,
+  "mode": "demo",
+  "release_id": "demo-v1",
+  "zip": "10002",
+  "schools": [
+    "D001",
+    "D006"
+  ],
+  "comparison_mode": "family_full",
+  "scored": 2,
+  "historical_pairs": 0,
+  "panel_available": false,
+  "checks": [
+    {
+      "name": "passport coverage and reproducible payload hashes; school history periods",
+      "passed": true
+    },
+    {
+      "name": "independent raw-value Pareto comparison",
+      "passed": true
+    },
+    {
+      "name": "family report CSV reflects actual applied indicators and weights",
+      "passed": true
+    },
+    {
+      "name": "map evidence counts and citywide numeric scale",
+      "passed": true
+    },
+    {
+      "name": "longitudinal and panel consistency; unchanged release",
+      "passed": true
+    }
+  ],
+  "limitation": "Internal consistency and independent recalculation; does not independently authenticate every optional reviewed source or imply live data completeness."
+}

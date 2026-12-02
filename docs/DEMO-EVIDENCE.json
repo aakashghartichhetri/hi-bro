@@ -1,0 +1,201 @@
+{
+  "methodology_version": "traffic-descriptive-v2",
+  "release": {
+    "mode": "demo",
+    "created_at": "2026-12-01T22:02:42+00:00",
+    "release_id": "demo-v1",
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "coverage": "Fictional sample; not real school or collision information.",
+    "school_count": 8,
+    "directory_period": "Illustrative",
+    "traffic_available": true
+  },
+  "catalog_quality": {
+    "schools": 8,
+    "zip_count": 8,
+    "point_count": 8,
+    "borough_count": 5,
+    "minimum_catalog_size": 500,
+    "expected_school_radius_rows": 48,
+    "actual_school_radius_rows": 48,
+    "gates": {
+      "catalog_size": false,
+      "all_boroughs": true,
+      "zip_coverage": true,
+      "coordinate_coverage": true,
+      "school_radius_coverage": true
+    }
+  },
+  "review_notes": [
+    {
+      "topic": "School coordinate coverage",
+      "detail": "8 of 8 directory schools have usable coordinates."
+    },
+    {
+      "topic": "School ZIP coverage",
+      "detail": "8 of 8 directory schools have a reported ZIP."
+    }
+  ],
+  "aggregate_sha256": "2da3c0e52cd44d6cd41c46ab6e7100fd7184a5dae756716d78e7f5895b4507c2",
+  "checks": [
+    {
+      "check": "Database integrity",
+      "passed": true,
+      "detail": "SQLite quick_check"
+    },
+    {
+      "check": "Catalog count matches manifest",
+      "passed": true,
+      "detail": "8 schools"
+    },
+    {
+      "check": "Metric invariants",
+      "passed": true,
+      "detail": "0 invalid aggregate rows"
+    },
+    {
+      "check": "Nested radius consistency",
+      "passed": true,
+      "detail": "0 contradictory 250 m / 500 m pairs"
+    },
+    {
+      "check": "School references",
+      "passed": true,
+      "detail": "0 orphaned school aggregates"
+    },
+    {
+      "check": "2023 ZIP reconciliation",
+      "passed": true,
+      "detail": "City 3311; ZIP total 3311; missing ZIP 0"
+    },
+    {
+      "check": "2024 ZIP reconciliation",
+      "passed": true,
+      "detail": "City 3649; ZIP total 3649; missing ZIP 0"
+    },
+    {
+      "check": "2025 ZIP reconciliation",
+      "passed": true,
+      "detail": "City 2850; ZIP total 2850; missing ZIP 0"
+    },
+    {
+      "check": "Reporting-year reconciliation",
+      "passed": true,
+      "detail": "Citywide years match release manifest"
+    },
+    {
+      "check": "Scope counts within city totals",
+      "passed": true,
+      "detail": "0 inconsistent rows"
+    }
+  ],
+  "checks_passed": true,
+  "city": [
+    {
+      "scope": "city",
+      "entity": "NYC",
+      "year": 2023,
+      "radius": 0,
+      "crashes": 3311,
+      "ped_crashes": 659,
+      "ped_injured": 437,
+      "known_age": 391,
+      "child_injured": 75,
+      "youth_injured": 129,
+      "pedestrian_crash_share": 19.9,
+      "child_injury_share": 19.18,
+      "age_coverage": 89.47,
+      "age_sensitivity": {
+        "unknown_age": 46,
+        "minimum_pct": 17.16,
+        "maximum_pct": 27.69,
+        "meaning": "Bounds under extreme assignments of unknown ages; not a confidence interval or injury probability."
+      },
+      "complete_calendar_period": true,
+      "year_over_year_crash_change_pct": null
+    },
+    {
+      "scope": "city",
+      "entity": "NYC",
+      "year": 2024,
+      "radius": 0,
+      "crashes": 3649,
+      "ped_crashes": 727,
+      "ped_injured": 482,
+      "known_age": 430,
+      "child_injured": 83,
+      "youth_injured": 141,
+      "pedestrian_crash_share": 19.92,
+      "child_injury_share": 19.3,
+      "age_coverage": 89.21,
+      "age_sensitivity": {
+        "unknown_age": 52,
+        "minimum_pct": 17.22,
+        "maximum_pct": 28.01,
+        "meaning": "Bounds under extreme assignments of unknown ages; not a confidence interval or injury probability."
+      },
+      "complete_calendar_period": true,
+      "year_over_year_crash_change_pct": 10.21
+    },
+    {
+      "scope": "city",
+      "entity": "NYC",
+      "year": 2025,
+      "radius": 0,
+      "crashes": 2850,
+      "ped_crashes": 566,
+      "ped_injured": 376,
+      "known_age": 337,
+      "child_injured": 65,
+      "youth_injured": 110,
+      "pedestrian_crash_share": 19.86,
+      "child_injury_share": 19.29,
+      "age_coverage": 89.63,
+      "age_sensitivity": {
+        "unknown_age": 39,
+        "minimum_pct": 17.29,
+        "maximum_pct": 27.66,
+        "meaning": "Bounds under extreme assignments of unknown ages; not a confidence interval or injury probability."
+      },
+      "complete_calendar_period": true,
+      "year_over_year_crash_change_pct": -21.9
+    }
+  ],
+  "radius_sensitivity": [
+    {
+      "year": 2023,
+      "schools_with_both_radii": 8,
+      "schools_with_nonzero_500m": 8,
+      "median_inner_share_pct": 40.2
+    },
+    {
+      "year": 2024,
+      "schools_with_both_radii": 8,
+      "schools_with_nonzero_500m": 8,
+      "median_inner_share_pct": 41.67
+    },
+    {
+      "year": 2025,
+      "schools_with_both_radii": 8,
+      "schools_with_nonzero_500m": 8,
+      "median_inner_share_pct": 41.58
+    }
+  ],
+  "limitations": [
+    "Observed reported events, not exposure-adjusted risk.",
+    "Unknown age bounds describe missingness, not sampling error.",
+    "School buffers overlap; never sum them to estimate citywide events.",
+    "Calendar period completion does not prove reporting completeness.",
+    "Demo data are synthetic; live data can be revised by publishers."
+  ],
+  "verification_gates": {
+    "internal_checks": true,
+    "live_required": true
+  },
+  "verified_at": "2026-12-01T22:02:43+00:00",
+  "verification_passed": true
+}

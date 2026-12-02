@@ -1,0 +1,16 @@
+services:
+  ifms:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      IFMS_AUTO_REFRESH: "0"
+      IFMS_REQUIRE_LIVE: "1"
+      IFMS_REFRESH_HOURS: "24"
+      IFMS_DIRECTORY_ONLY: "0"
+      SOCRATA_APP_TOKEN: ${SOCRATA_APP_TOKEN:-}
+    volumes:
+      - ifms-data:/app/data
+    restart: unless-stopped
+volumes:
+  ifms-data:

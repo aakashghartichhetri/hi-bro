@@ -1,0 +1,13 @@
+{
+  "source_url": "https://infohub.nyced.org/in-our-schools/operations/lcgms",
+  "source_filename": "lcgms.xlsx",
+  "source_sha256": "c044949d5456ba7639c9d932868bfd227ef3e562b1428901853111b76cf8a58f",
+  "source_format": "UTF-16 LE HTML table",
+  "source_rows": 1904,
+  "excluded_rows": 3,
+  "distinct_dbns": 1901,
+  "distinct_zips": 174,
+  "processed_at": "2026-12-01T23:05:41+00:00",
+  "snapshot_sha256": "77277cacb4f84f4ec0f3ab1d4720f4ab4fc5ad8895bd3d2ac9913c0d7cd65ec1",
+  "note": "Derived postal-only snapshot from operator-uploaded report; not independently re-downloaded. No staff contact data retained. Snapshot is not the current admissions population or a guarantee of location currency."
+}

@@ -1,0 +1,33 @@
+{
+  "release_id": "live-2026-12-02T21:02:27+00:00-edu-2026-12-02T21:03:31+00:00-edu-2026-12-02T21:03:41+00:00-edu-2026-12-02T21:03:54+00:00-class-2026-12-02T21:09:19+00:00",
+  "source_acquisition": "2026-12-02",
+  "school_count": 747,
+  "education_rows": 7031,
+  "available_indicator_types": [
+    "ela_proficiency",
+    "math_proficiency",
+    "attendance_rate",
+    "class_size",
+    "traffic"
+  ],
+  "missing_indicator_types": [
+    "growth_ela",
+    "instruction_support",
+    "teacher_safety",
+    "cafeteria_clear",
+    "family_trust"
+  ],
+  "files": {
+    "bundled-data/refresh-status.json": "125d13f4eb5ce35e7e82a9d4d5fb082e5e27a11470c648acedc9299ecf714e3d",
+    "bundled-data/release.sqlite": "87a1010ac38e818885b11ed4564867f72d78041ba112a73c8efac7927d73829e",
+    "evidence/education-source-catalog.json": "496aa8a316caea9427495b845c4ecf9b34c67a3a05d71e5b35b371db8ae60256",
+    "evidence/education-sync.json": "62ab5235325ae5ef2c4b748cb3bf3244f9be75442752c53f044e17e5c6b1354f",
+    "evidence/ifms-v84-actual-audit.json": "eadcef455ce42568a3e505b5fc686510e22ccd05195dea3c4a97cc67d41230ae",
+    "evidence/ifms-v84-class-size-report.json": "80691bd25370ae4ef442089ca6a474cd76b14787fd6b7c5a58dcec65b420c5d0",
+    "evidence/ifms-v84-live-evidence.json": "8d02029d92f3e9ea833c72f1aa976dfacffc51a34a6d3b6c64a85646bd38d394",
+    "evidence/traffic-reconciliation.json": "a36d114c70033f7028ee10c3de3b384538b3ad0312bef273585bf271d54278bc",
+    "source-data/class-size-2025.xlsx": "d4ffe75ef5ea284811948418a2998beec1834452530ad36dddcfb58e467ddd0c",
+    "source-data/lcgms.csv": "77277cacb4f84f4ec0f3ab1d4720f4ab4fc5ad8895bd3d2ac9913c0d7cd65ec1",
+    "source-data/lcgms.provenance.json": "06c8ff69b23e92a3bc2aaaaf9d0e067da293f60979ea809452730da705177c9d"
+  }
+}

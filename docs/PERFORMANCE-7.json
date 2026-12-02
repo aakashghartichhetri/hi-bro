@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "schools": 747,
+  "metrics": "10 controlled synthetic metrics per school, not real academic outcomes",
+  "requests_each": 25,
+  "cache_disabled": {
+    "median_ms": 142.33,
+    "p95_ms": 265.81
+  },
+  "cache_warm": {
+    "median_ms": 2.81,
+    "p95_ms": 6.28
+  },
+  "median_speedup": 50.65,
+  "json_bytes": 130098,
+  "gzip_wire_bytes": 7115,
+  "same_response": true,
+  "limitation": "In-process ASGI test client, same query repeated; local synthetic benchmark, not hosted load capacity."
+}

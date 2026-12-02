@@ -1,0 +1,48 @@
+{
+  "available": 503,
+  "catalog_schools": 747,
+  "excluded": {
+    "incomplete_grade_coverage": 187,
+    "no_general_education_rows": 52,
+    "no_regular_k5_workbook_rows": 5
+  },
+  "sheet": "K-5 Average",
+  "headers": {
+    "K-5 Average": [
+      "DBN",
+      "School Name",
+      "Grade Level",
+      "Program Type",
+      "Number of Students",
+      "Number of Classes",
+      "Average Class Size",
+      "Minimum Class Size",
+      "Maximum Class Size"
+    ],
+    "K-5 Counts": [
+      "DBN",
+      "School Name",
+      "Grade Level",
+      "Program Type",
+      "Class Size",
+      "Number of Students",
+      "Number of Classes"
+    ]
+  },
+  "sha256": "d4ffe75ef5ea284811948418a2998beec1834452530ad36dddcfb58e467ddd0c",
+  "year": 2025,
+  "source_url": "https://infohub.nyced.org/docs/default-source/default-document-library/june-2024-25-class-size---school.xlsx",
+  "reconciliation": {
+    "average_sheet": "K-5 Average",
+    "counts_sheet": "K-5 Counts",
+    "groups": 10057,
+    "average_rows": 10057,
+    "count_rows": 15095,
+    "passed": true
+  },
+  "scope": "K–5 general education; weighted by class counts; all observed regular grades and catalog-listed grades required",
+  "inserted": 503,
+  "reviewed_conflicts_preserved": 0,
+  "state": "validated",
+  "retrieved_at": "2026-12-02T21:09:19+00:00"
+}

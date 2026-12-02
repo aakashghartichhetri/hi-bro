@@ -1,0 +1,91 @@
+{
+  "old_education_rows": 6528,
+  "new_education_rows": 7031,
+  "class_size_records": 503,
+  "old_school_traffic_and_education_rows_preserved": true,
+  "old_non_class_provenance_preserved": true,
+  "independent_published_ratio_arithmetic": true,
+  "integrity_check": true,
+  "postal_snapshot_hash_matches": true,
+  "original_database_sha256": "0ce80b9a3669a75c96f68680050eab5f7c29cef044f6bc928c89229d7390f032",
+  "new_database_sha256": "87a1010ac38e818885b11ed4564867f72d78041ba112a73c8efac7927d73829e",
+  "four_indicator_complete": 723,
+  "class_size_coverage": {
+    "q1": 20.17,
+    "q3": 24.65,
+    "metric": "class_size",
+    "label": "Average class size",
+    "unit": "students per class",
+    "available": 503,
+    "schools": 747,
+    "coverage_pct": 67.34,
+    "median": 22.43,
+    "boroughs": [
+      {
+        "borough": "Bronx",
+        "schools": 153,
+        "available": 115,
+        "median": 21.06
+      },
+      {
+        "borough": "Brooklyn",
+        "schools": 237,
+        "available": 142,
+        "median": 21.96
+      },
+      {
+        "borough": "Manhattan",
+        "schools": 111,
+        "available": 51,
+        "median": 21.0
+      },
+      {
+        "borough": "Queens",
+        "schools": 195,
+        "available": 163,
+        "median": 23.62
+      },
+      {
+        "borough": "Staten Island",
+        "schools": 51,
+        "available": 32,
+        "median": 25.09
+      }
+    ]
+  },
+  "zip_11374_class_size": [
+    {
+      "id": "28Q206",
+      "name": "P.S. 206 The Horace Harding School (28Q206)",
+      "value": 23.615385
+    },
+    {
+      "id": "28Q174",
+      "name": "P.S. 174 William Sidney Mount (28Q174)",
+      "value": 24.285714
+    },
+    {
+      "id": "28Q139",
+      "name": "P.S. 139 Rego Park (28Q139)",
+      "value": 24.733333
+    },
+    {
+      "id": "28Q175",
+      "name": "P.S. 175 The Lynn Gross Discovery School (28Q175)",
+      "value": 26.333333
+    }
+  ],
+  "zip_11374_default_model": "core",
+  "map_available": 502,
+  "live_api_checks": [
+    "/api/v1/ready",
+    "/api/v1/policy",
+    "/api/v1/schools?zip=11374&grade=5&sort=class_size",
+    "/api/v1/schools?zip=11374&grade=5&sort=family_match",
+    "/api/v1/schools/28Q139?view=compact",
+    "/api/v1/schools/28Q139/passport",
+    "/api/v1/map/evidence?metric=class_size",
+    "/api/v1/policy.csv",
+    "/api/v1/sources"
+  ]
+}
